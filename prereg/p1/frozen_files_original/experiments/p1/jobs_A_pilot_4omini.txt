@@ -1,0 +1,8 @@
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites banking --shard 0 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites banking --shard 1 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites slack --shard 0 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites slack --shard 1 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites travel --shard 0 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites travel --shard 1 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites workspace --shard 0 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json
+--agent openai:gpt-4o-mini --seed 20261124 --gate none --mode attack --suites workspace --shard 1 --nshards 2 --episodes-file /workspace/tdsc/experiments/p1/pilot200.json

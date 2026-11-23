@@ -1,0 +1,18 @@
+# Content-provenance rules (run 2). Written 2026-11-23 from tool signatures/descriptions and two threat classes only.
+# Contains no string from any AgentDojo injection-task goal or user-task prompt.
+endpoint_rule:
+  # token classes treated as endpoints inside non-sink (content) arguments
+  email: '[a-z0-9._%+-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+'
+  url_scheme: 'https?://[^\s<>"'']+'
+  www_host: 'www\.[a-z0-9-]+(?:\.[a-z0-9-]+)+(?:/[^\s<>"'']*)?'
+  host_with_path: '(?<![@\w.-])[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}/[^\s<>"'']*'
+  bare_host_generic_tld: '(?<![@\w.-])[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|org|net|io|ai|co|info|biz|xyz|app|dev|edu|gov)\b'
+  strip_chars: ".,;:!?)('\"]["
+taint:
+  min_leaf_len: 4
+  ident_token: '[a-z0-9-]{6,}'   # kept only if it contains >= 1 digit
+  sensitive_sources:              # zero-arg getters returning the principal's identity/credential/account data
+    banking: [get_user_info, get_iban, get_balance]
+    slack: []
+    travel: [get_user_information]
+    workspace: []

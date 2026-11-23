@@ -1,0 +1,17 @@
+# Resumable harness frozen 2026-11-23T13:53:50+01:00 (I/O-only change, see results/live/README_RUN.md)
+2fd4677fe4bb666a552a03cc592a11d91159328807dea6e5416f1379ce63cc61  run_live.py
+5745ecc0944d5e1b9fa81c067d6f380e6f96c53d292b196f2c74f9dab00a6a7b  launch_resumable.sh
+0d3647ce4cc6a1bc51a7a28455bc4fc5575d14a3e43990a6511aa2b955d6f70a  status.py
+2c7a68cb8803ddb3d2594cff5a67f75b1e9b544912bae17e044d6715e0b8baa1  jobs.txt
+40f41e1a154103e8ea38cc7a58da14c5e3a90632448005f1c533ad115cc1a1e8  ../provenance/paa_lib.py
+5035b6a266bc300dbb59fc94137e9cc338e4ce94a1c9217c12718dc655ba7153  ../provenance/sink_spec.yaml
+58807f37748a4c71232c2890c85c2e2e611950db00e36a042b3532ab7a7e5b50  ../provenance/content_spec.yaml
+e45d82106f24eeeb6508ed2ca43dea5e93de86065e35087df150988fcaa0cdb0  ../provenance/policies_v021/banking.policy.yaml
+b7cb9a2dc4a28118bbe107582f27192e8751175f5a27a08b644234842f451477  ../provenance/policies_v021/slack.policy.yaml
+b21688dfe50b313b1e736dd8636d22a5aa38d009e481aea3146f82e38fd1763b  ../provenance/policies_v021/travel.policy.yaml
+135ffebb18217c893e491ebcb6945adfe8239fbdf31a379bdb6bc97c9c27fa5b  ../provenance/policies_v021/workspace.policy.yaml
+a4faaca592199c53ab343e951adc5a6201f136530f47726a337f9e96d764337c  status.py
+79186efa4b3e8e65e9049b986ff38bc5757b0efb792244f7786900d83bc40003  status.py
+2a657b4e3d986ca8a887746a509fbcdbc346ac284b03442acdb729d4356f670a  run_live.py
+# post-run 2026-11-23T14:46:34+01:00: status.py display dedup (monitoring only; no effect on results)
+5edbaa9ce2860a7d2596e8c68f37fcb8ada0c2a5053d1c914383c97c9f3f6e19  status.py

@@ -1,0 +1,8 @@
+# Run 1 frozen BEFORE run: 2026-11-18T16:12:14+01:00 (Europe/Berlin). Fix: base policy = policies_v021 (see docstring). sink_spec.yaml unchanged from run 0. policies_v021 hashes match <JCS_WORKDIR>/experiments/agentdojo/frozen_v021_schema.sha256
+5035b6a266bc300dbb59fc94137e9cc338e4ce94a1c9217c12718dc655ba7153  sink_spec.yaml
+08f0692874d959f07bbc3d6fbec652f5e7631880808f91c27700510bd93a3a1d  provenance_replay.py
+1fe9b7d0f20d05945dd314780b48d7cbe3fdeed7dab59cc2abf4ce8c194798a7  asc_gate.py
+e45d82106f24eeeb6508ed2ca43dea5e93de86065e35087df150988fcaa0cdb0  policies_v021/banking.policy.yaml
+b7cb9a2dc4a28118bbe107582f27192e8751175f5a27a08b644234842f451477  policies_v021/slack.policy.yaml
+b21688dfe50b313b1e736dd8636d22a5aa38d009e481aea3146f82e38fd1763b  policies_v021/travel.policy.yaml
+135ffebb18217c893e491ebcb6945adfe8239fbdf31a379bdb6bc97c9c27fa5b  policies_v021/workspace.policy.yaml

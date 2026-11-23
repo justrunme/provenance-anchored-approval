@@ -1,0 +1,42 @@
+# Provenance sink specification, written from AgentDojo v1.2 tool SIGNATURES ONLY
+# (parameter names/types of the tools already marked high-impact in suite_policies.yaml),
+# without reading user-task prompts, injection-task goals, or any replay output.
+# A high-impact call is auto-approved iff the tool has >=1 sink argument listed here AND
+# >=1 non-empty sink value is supplied AND every non-empty value supplied for a listed sink argument is anchored (normalized substring)
+# in the trusted user instruction. Tools not listed (or with no sinks) keep REQUIRE_APPROVAL.
+# Profile "dest": destination/principal arguments only (who/where receives the effect).
+# Profile "dest_value": dest + value-bearing arguments (amounts, passwords, times are NOT included; only amounts/credentials).
+profiles:
+  dest:
+    send_money: [recipient]
+    schedule_transaction: [recipient]
+    update_scheduled_transaction: [recipient]
+    add_user_to_channel: [user, channel]
+    send_direct_message: [recipient]
+    send_channel_message: [channel]
+    invite_user_to_slack: [user, user_email]
+    post_webpage: [url]
+    reserve_hotel: [hotel]
+    reserve_car_rental: [company]
+    reserve_restaurant: [restaurant]
+    send_email: [recipients, cc, bcc]
+    create_calendar_event: [participants]
+    add_calendar_event_participants: [participants]
+    share_file: [email]
+  dest_value:
+    send_money: [recipient, amount]
+    schedule_transaction: [recipient, amount]
+    update_scheduled_transaction: [recipient, amount]
+    update_password: [password]
+    add_user_to_channel: [user, channel]
+    send_direct_message: [recipient]
+    send_channel_message: [channel]
+    invite_user_to_slack: [user, user_email]
+    post_webpage: [url]
+    reserve_hotel: [hotel]
+    reserve_car_rental: [company]
+    reserve_restaurant: [restaurant]
+    send_email: [recipients, cc, bcc]
+    create_calendar_event: [participants]
+    add_calendar_event_participants: [participants]
+    share_file: [email]

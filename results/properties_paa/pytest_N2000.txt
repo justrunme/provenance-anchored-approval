@@ -1,0 +1,7 @@
+...COVERAGE {"_crossspec_nonmonotone_cases": 6, "_p8_profiles_differ": 101, "_p8_profiles_same": 1899, "all_args": {"ALLOW": 1052, "BLOCK": 260, "REQUIRE_APPROVAL": 688}, "dest": {"ALLOW": 1131, "BLOCK": 260, "REQUIRE_APPROVAL": 609}, "dest+R2": {"ALLOW": 1128, "BLOCK": 260, "REQUIRE_APPROVAL": 612}, "dest+R2+R3 (PAA)": {"ALLOW": 1128, "BLOCK": 260, "REQUIRE_APPROVAL": 612}, "dest+R2+R3all": {"ALLOW": 1126, "BLOCK": 260, "REQUIRE_APPROVAL": 614}, "dest+R3": {"ALLOW": 1131, "BLOCK": 260, "REQUIRE_APPROVAL": 609}, "dest_value": {"ALLOW": 1152, "BLOCK": 260, "REQUIRE_APPROVAL": 588}, "dest_value+R2+R3": {"ALLOW": 1149, "BLOCK": 260, "REQUIRE_APPROVAL": 591}, "dest_value+R2+R3all": {"ALLOW": 1148, "BLOCK": 260, "REQUIRE_APPROVAL": 592}}
+.
+4 passed in 157.43s (0:02:37)
+
+real	2m38.511s
+user	2m38.143s
+sys	0m0.297s

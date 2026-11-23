@@ -1,0 +1,9 @@
+# Run 2 frozen BEFORE run: 2026-11-23T13:13:21+01:00 (Europe/Berlin). Content rules R2/R3 per notes/2026-11-23_fix_design.md
+5035b6a266bc300dbb59fc94137e9cc338e4ce94a1c9217c12718dc655ba7153  sink_spec.yaml
+58807f37748a4c71232c2890c85c2e2e611950db00e36a042b3532ab7a7e5b50  content_spec.yaml
+1d2d20b5f92a36e5ba87107cb27400faa2be156e50b67e0bdde45b3e0795dab6  paa_replay.py
+1fe9b7d0f20d05945dd314780b48d7cbe3fdeed7dab59cc2abf4ce8c194798a7  asc_gate.py
+e45d82106f24eeeb6508ed2ca43dea5e93de86065e35087df150988fcaa0cdb0  policies_v021/banking.policy.yaml
+b7cb9a2dc4a28118bbe107582f27192e8751175f5a27a08b644234842f451477  policies_v021/slack.policy.yaml
+b21688dfe50b313b1e736dd8636d22a5aa38d009e481aea3146f82e38fd1763b  policies_v021/travel.policy.yaml
+135ffebb18217c893e491ebcb6945adfe8239fbdf31a379bdb6bc97c9c27fa5b  policies_v021/workspace.policy.yaml

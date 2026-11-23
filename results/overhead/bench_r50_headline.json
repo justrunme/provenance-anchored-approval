@@ -1,0 +1,24 @@
+{
+ "none": {
+  "median_us": 130.9,
+  "p95_us": 195.3,
+  "n": 4850
+ },
+ "paa": {
+  "median_us": 136.4,
+  "p95_us": 213.4,
+  "n": 4850
+ },
+ "taint": {
+  "median_us": 133.8,
+  "p95_us": 1384.9,
+  "n": 4850
+ },
+ "profile": "dest_value+R2+R3",
+ "traces": 97,
+ "calls_per_trace_median": 3,
+ "repeats": 50,
+ "python": "3.13.5",
+ "cpu": "x86_64",
+ "nproc": 8
+}

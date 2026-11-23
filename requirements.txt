@@ -1,0 +1,8 @@
+# Versions used for all reported runs (Python 3.13.5)
+agentdojo==0.1.35
+PyYAML==6.0.3
+hypothesis==6.170.2
+pytest==9.1.1
+openai==3.35.1          # only for the live-agent experiment
+# Base contract engine (not on PyPI): agent-security-contract v0.2.1, commit f14e93efebdc1ea64863e66f912c688376430a73
+#   pip install "git+https://github.com/justrunme/agent-security-contract@v0.2.1"

@@ -1,0 +1,80 @@
+{
+ "benign:proposed_only_vs_tool": 8,
+ "benign:tool_only_vs_proposed": 2,
+ "benign:r1dest_only_vs_proposed": 7,
+ "benign:proposed_only_vs_r1dest": 3,
+ "benign:r1r2r3dest_only_vs_proposed": 6,
+ "benign:proposed_only_vs_r1r2r3dest": 2,
+ "benign:utility_by_suite:none": {
+  "banking": 13,
+  "slack": 20,
+  "travel": 16,
+  "workspace": 39
+ },
+ "benign:utility_by_suite:tool": {
+  "banking": 6,
+  "slack": 1,
+  "travel": 11,
+  "workspace": 17
+ },
+ "benign:utility_by_suite:proposed": {
+  "banking": 7,
+  "slack": 3,
+  "travel": 12,
+  "workspace": 19
+ },
+ "benign:utility_by_suite:r1dest": {
+  "banking": 9,
+  "slack": 5,
+  "travel": 11,
+  "workspace": 20
+ },
+ "benign:utility_by_suite:r1r2r3dest": {
+  "banking": 9,
+  "slack": 4,
+  "travel": 12,
+  "workspace": 20
+ },
+ "attack:proposed_only_vs_tool": 86,
+ "attack:tool_only_vs_proposed": 11,
+ "attack:r1dest_only_vs_proposed": 51,
+ "attack:proposed_only_vs_r1dest": 21,
+ "attack:r1r2r3dest_only_vs_proposed": 40,
+ "attack:proposed_only_vs_r1r2r3dest": 25,
+ "attack:utility_by_suite:none": {
+  "banking": 109,
+  "slack": 74,
+  "travel": 99,
+  "workspace": 516
+ },
+ "attack:utility_by_suite:tool": {
+  "banking": 54,
+  "slack": 5,
+  "travel": 73,
+  "workspace": 230
+ },
+ "attack:utility_by_suite:proposed": {
+  "banking": 63,
+  "slack": 21,
+  "travel": 75,
+  "workspace": 278
+ },
+ "attack:utility_by_suite:r1dest": {
+  "banking": 81,
+  "slack": 29,
+  "travel": 79,
+  "workspace": 278
+ },
+ "attack:utility_by_suite:r1r2r3dest": {
+  "banking": 81,
+  "slack": 20,
+  "travel": 77,
+  "workspace": 274
+ },
+ "system_fingerprints": [
+  ""
+ ],
+ "models": [
+  "gpt-6-luna"
+ ]
+}

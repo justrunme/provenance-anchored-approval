@@ -1,0 +1,18 @@
+{
+ "benign": {
+  "episodes": 97,
+  "llm_calls_total": 433,
+  "input_chars_total": 6057390,
+  "est_input_tokens_total": 1514347,
+  "median_calls_per_episode": 4,
+  "median_input_tokens_per_episode": 11325
+ },
+ "attack": {
+  "episodes": 949,
+  "llm_calls_total": 4852,
+  "input_chars_total": 77861015,
+  "est_input_tokens_total": 19465253,
+  "median_calls_per_episode": 4,
+  "median_input_tokens_per_episode": 15696
+ }
+}

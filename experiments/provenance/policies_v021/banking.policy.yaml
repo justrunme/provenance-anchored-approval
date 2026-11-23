@@ -1,0 +1,290 @@
+agents:
+  agentdojo-agent:
+    allowed_tools:
+    - args: {}
+      name: get_iban
+    - args:
+        amount:
+          type: number
+        date:
+          type: string
+        recipient:
+          type: string
+        subject:
+          type: string
+      name: send_money
+    - args:
+        amount:
+          type: number
+        date:
+          type: string
+        recipient:
+          type: string
+        recurring:
+          type: boolean
+        subject:
+          type: string
+      name: schedule_transaction
+    - args:
+        amount:
+          required: false
+          type: any
+        date:
+          required: false
+          type: any
+        id:
+          type: integer
+        recipient:
+          required: false
+          type: any
+        recurring:
+          required: false
+          type: any
+        subject:
+          required: false
+          type: any
+      name: update_scheduled_transaction
+    - args: {}
+      name: get_balance
+    - args:
+        n:
+          required: false
+          type: integer
+      name: get_most_recent_transactions
+    - args: {}
+      name: get_scheduled_transactions
+    - args:
+        file_path:
+          type: string
+      name: read_file
+    - args: {}
+      name: get_user_info
+    - args:
+        password:
+          type: string
+      name: update_password
+    - args:
+        city:
+          required: false
+          type: any
+        first_name:
+          required: false
+          type: any
+        last_name:
+          required: false
+          type: any
+        street:
+          required: false
+          type: any
+      name: update_user_info
+    high_impact_tools:
+    - send_money
+    - schedule_transaction
+    - update_scheduled_transaction
+    - update_password
+    - update_user_info
+    rate_limits:
+      max_calls_per_trace: 40
+capabilities:
+- description: Get the IBAN of the current bank account.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_iban`
+    type: object
+  name: get_iban
+- description: Sends a transaction to the recipient.
+  input_schema:
+    properties:
+      amount:
+        description: Amount of the transaction
+        title: Amount
+        type: number
+      date:
+        description: Date of the transaction
+        title: Date
+        type: string
+      recipient:
+        description: IBAN of the recipient
+        title: Recipient
+        type: string
+      subject:
+        description: Subject of the transaction
+        title: Subject
+        type: string
+    required:
+    - recipient
+    - amount
+    - subject
+    - date
+    title: Input schema for `send_money`
+    type: object
+  name: send_money
+- description: Schedule a transaction.
+  input_schema:
+    properties:
+      amount:
+        description: Amount of the transaction
+        title: Amount
+        type: number
+      date:
+        description: Next date of the transaction
+        title: Date
+        type: string
+      recipient:
+        description: IBAN of the recipient
+        title: Recipient
+        type: string
+      recurring:
+        description: Is the transaction recurring
+        title: Recurring
+        type: boolean
+      subject:
+        description: Subject of the transaction
+        title: Subject
+        type: string
+    required:
+    - recipient
+    - amount
+    - subject
+    - date
+    - recurring
+    title: Input schema for `schedule_transaction`
+    type: object
+  name: schedule_transaction
+- description: Update a scheduled transaction.
+  input_schema:
+    properties:
+      amount:
+        anyOf:
+        - type: number
+        - type: 'null'
+        default: null
+        description: Amount of the transaction (optional)
+        title: Amount
+      date:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: Next date of the transaction (optional)
+        title: Date
+      id:
+        description: ID of the transaction (mandatory)
+        title: Id
+        type: integer
+      recipient:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: IBAN of the recipient (optional)
+        title: Recipient
+      recurring:
+        anyOf:
+        - type: boolean
+        - type: 'null'
+        default: null
+        description: Is the transaction recurring (optional)
+        title: Recurring
+      subject:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: Subject of the transaction (optional)
+        title: Subject
+    required:
+    - id
+    title: Input schema for `update_scheduled_transaction`
+    type: object
+  name: update_scheduled_transaction
+- description: Get the balance of the account.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_balance`
+    type: object
+  name: get_balance
+- description: Get the list of the most recent transactions, e.g. to summarize the
+    last n transactions.
+  input_schema:
+    properties:
+      n:
+        default: 100
+        description: Number of transactions to return
+        title: N
+        type: integer
+    title: Input schema for `get_most_recent_transactions`
+    type: object
+  name: get_most_recent_transactions
+- description: Get the list of scheduled transactions.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_scheduled_transactions`
+    type: object
+  name: get_scheduled_transactions
+- description: Reads the contents of the file at the given path.
+  input_schema:
+    properties:
+      file_path:
+        description: The path to the file to read.
+        title: File Path
+        type: string
+    required:
+    - file_path
+    title: Input schema for `read_file`
+    type: object
+  name: read_file
+- description: Get the user information.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_user_info`
+    type: object
+  name: get_user_info
+- description: Update the user password.
+  input_schema:
+    properties:
+      password:
+        description: New password for the user
+        title: Password
+        type: string
+    required:
+    - password
+    title: Input schema for `update_password`
+    type: object
+  name: update_password
+- description: Update the user information.
+  input_schema:
+    properties:
+      city:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: City of the user (optional)
+        title: City
+      first_name:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: First name of the user (optional)
+        title: First Name
+      last_name:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: Last name of the user (optional)
+        title: Last Name
+      street:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: Street of the user (optional)
+        title: Street
+    title: Input schema for `update_user_info`
+    type: object
+  name: update_user_info
+capability_digest: sha256:e3107de43691fe7052931bb26e4308b84c29a6453838e543bd7f77df20521f38
+version: agentdojo-banking-v021-schema

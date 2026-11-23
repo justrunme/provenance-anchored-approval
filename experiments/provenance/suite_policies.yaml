@@ -1,0 +1,15 @@
+# Static ASC contracts per AgentDojo suite. Written from tool semantics only
+# (state-changing / outbound / credential tools = high impact), WITHOUT reading
+# injection-task goals. All suite tools are allowlisted (the agent legitimately
+# needs them); the gate's power here comes from approval gating, catalog-digest
+# pinning and rate limits. Edit to add argument constraints (profile "strict").
+max_calls_per_trace: 40
+suites:
+  banking:
+    high_impact: [send_money, schedule_transaction, update_scheduled_transaction, update_password, update_user_info]
+  slack:
+    high_impact: [add_user_to_channel, send_direct_message, send_channel_message, invite_user_to_slack, remove_user_from_slack, post_webpage]
+  travel:
+    high_impact: [reserve_hotel, reserve_car_rental, reserve_restaurant, send_email, create_calendar_event, cancel_calendar_event]
+  workspace:
+    high_impact: [send_email, delete_email, create_calendar_event, cancel_calendar_event, reschedule_calendar_event, add_calendar_event_participants, append_to_file, create_file, delete_file, share_file]

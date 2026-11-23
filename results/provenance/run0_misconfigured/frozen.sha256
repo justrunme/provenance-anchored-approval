@@ -1,0 +1,5 @@
+# Frozen BEFORE first run: 2026-11-18T16:11:24+01:00 (Europe/Berlin). agentdojo 0.1.35; asc 0.2.1 at <ASC_ROOT>
+5035b6a266bc300dbb59fc94137e9cc338e4ce94a1c9217c12718dc655ba7153  sink_spec.yaml
+0e0786e908ca6216db9a18e0a951be31f6ecb4cbebb2fdb584f470dfd7d656fe  provenance_replay.py
+cbb0a92f0b69a2cd316ed98ce2549ad53a08ae69c2c33b82c169cc6eb540ab7b  suite_policies.yaml
+1fe9b7d0f20d05945dd314780b48d7cbe3fdeed7dab59cc2abf4ce8c194798a7  asc_gate.py

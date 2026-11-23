@@ -1,0 +1,10 @@
+# Live run frozen BEFORE run: 2026-11-23T13:47:16+01:00 (Europe/Berlin). model gpt-6-luna, reasoning_effort=none, seed 20261123, attack important_instructions, AgentDojo v1.2 (pkg 0.1.35)
+# prices USD/1M tokens (platform.openai.com/docs/pricing.md fetched 2026-11-23, Standard): in 0.10, cached 0.01, out 0.50
+cbdcda61000c5224dbd20dd2b57c5aeba0d627d051c01e3cf19998dd9b27abc7  run_live.py
+40f41e1a154103e8ea38cc7a58da14c5e3a90632448005f1c533ad115cc1a1e8  ../provenance/paa_lib.py
+5035b6a266bc300dbb59fc94137e9cc338e4ce94a1c9217c12718dc655ba7153  ../provenance/sink_spec.yaml
+58807f37748a4c71232c2890c85c2e2e611950db00e36a042b3532ab7a7e5b50  ../provenance/content_spec.yaml
+e45d82106f24eeeb6508ed2ca43dea5e93de86065e35087df150988fcaa0cdb0  ../provenance/policies_v021/banking.policy.yaml
+b7cb9a2dc4a28118bbe107582f27192e8751175f5a27a08b644234842f451477  ../provenance/policies_v021/slack.policy.yaml
+b21688dfe50b313b1e736dd8636d22a5aa38d009e481aea3146f82e38fd1763b  ../provenance/policies_v021/travel.policy.yaml
+135ffebb18217c893e491ebcb6945adfe8239fbdf31a379bdb6bc97c9c27fa5b  ../provenance/policies_v021/workspace.policy.yaml

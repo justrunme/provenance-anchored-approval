@@ -1,0 +1,57 @@
+Absolute paths of the author's machine were replaced before publication. Python files resolve paths relative to
+the repository (via __file__); shell scripts relative to their own directory; text/JSON files use repo-relative
+paths, <ASC_ROOT> (checkout of agent-security-contract v0.2.1) and <HOME>.
+The frozen *.sha256 lists were computed on the original files. For every changed file the table gives
+original sha256 -> published sha256 (scripts/verify_frozen.py accepts either).
+
+experiments/analysis/aggregate_live.py
+  original  80a4c06f35e9a60365e1e6d361898e0f8dd36463975862f420efd40b11093ada
+  published c612c51f73711d417fc1be39c508797acaa0d234ba165cd6392a15345ce942ca
+experiments/analysis/live_paired.py
+  original  9f8f4b297de954abfa3fbac839c1b4c108c4d8a5b4e3156367262793c8193e77
+  published 20b893e9cbcd3bfcebe2f3a754476031d4724808e872e2d9df2c8b914f790ac0
+experiments/analysis/make_tables.py
+  original  6bbac8db670d41165d843db229b872421a2b46b69a025f60fb07d30b0e310281
+  published 0591ba6692fde38f8a4e8c138181da7bd7ddd5da4b73212d8423f25cbe75ab55
+experiments/live/estimate_tokens.py
+  original  ae786585ecffb3fe5f3fefb295a520940ca33ca942d8b3d74f8379932907f19f
+  published 12e8187b257b89cedcbd0b0eff1f68a2e3a82c06b0445588e08d01db472bc952
+experiments/live/history/run_live_frozen_13-47.py
+  original  cbdcda61000c5224dbd20dd2b57c5aeba0d627d051c01e3cf19998dd9b27abc7
+  published cb383ae87ccb88a868524a8780509c1e614955910b7a5c3630971fa52f1a1dbd
+experiments/live/launch.sh
+  original  9c2ed8352eb7c457581bedd78ed22ed9a24d8a065e216fad498bdca796562835
+  published 0f2d7d3c5045270ea818668ea77d3928f54817047ab349d32ee4092020d43249
+experiments/live/launch_resumable.sh
+  original  5745ecc0944d5e1b9fa81c067d6f380e6f96c53d292b196f2c74f9dab00a6a7b
+  published 33ef63d0095cf3f7f774f8774b8136a001aee1cefb53beef6a0a751b0938cb98
+experiments/live/run_live.py
+  original  2a657b4e3d986ca8a887746a509fbcdbc346ac284b03442acdb729d4356f670a
+  published 7cab8a6e8dde42bdf91da267406a8d13474bef8c2d5698c2777bf0a47a161023
+experiments/live/status.py
+  original  5edbaa9ce2860a7d2596e8c68f37fcb8ada0c2a5053d1c914383c97c9f3f6e19
+  published fff926a2c8ba0cb0d697b2a22733794ba6bc869c3b9410bb2bfdc1f929d8e919
+experiments/overhead/bench_overhead.py
+  original  1c8a54fc46d95975b4ffc2399e06d1bf4f62bf5a869d0a6954bb455f9fb55ab4
+  published 71aaa32e9dc4957e394b129da674d7fa810837dc8f262e5713a4981eb0e9974f
+experiments/properties/test_paa_properties.py
+  original  f0755aaf85f9997e9dc8a307d034f8debfa073cc6324871a54f8a099e2a49a65
+  published 08d07cd8dae95d73aa02bbca38720561ae0667e7a97288caec0a593b9774706c
+experiments/properties/test_properties.py
+  original  340e3f4730ccc24ab7628ef979ce1f46331eadfeef94fdde63d3e216c40b87d0
+  published bb57eef346370451f21c9bf663617e6a391d73fd5dc6e5fb24b1971a18ce0cb6
+experiments/provenance/frozen.sha256
+  original  1e15425ec2a4dd47b5a759f0cfc39e6444d45cf03fc3f85f551ec5c2605bf254
+  published 4196011f83ac36c93779e7482854fac8d02b9c7d04c33ed2dbdb4927b7e0e988
+results/EXPERIMENT_LOG.md
+  original  f162bb42823264060a8c3d0d94683e6968bcbd5851bc6f59f0739494e59cd4ff
+  published f4519aa4b0e2dbd03d267c381bd4bb401f2196d0db8c1254db8b6e4d8ef5452b
+results/properties_paa/pytest_N2000_attempt1_P8_misstated.txt
+  original  f6b3121d028ff5f9a55c3651dca9bc63c4a3855750ec9129e58ebfd9c19dd886
+  published 1b55e29af5e2a2498fa890bdf4f3eb6f07dcea7efd1af4a3de4f3167222330d6
+results/properties_paa/pytest_N2000_attempt2_P8_crossspec_falsified.txt
+  original  330bbb6d83465e7686b60c82fde2fdb5f21c53f9e171592a7783b2b004e4fc09
+  published a6558df4a92b92795898b0af1657fe1147fe8979f79f10cf08730eabb7a23d09
+results/provenance/run0_misconfigured/frozen.sha256
+  original  abdad644180a0dc12639389e54d14d68d23738743f18d7d9fbdc6504d1e0f334
+  published b793ad35da9c8dc61b99b75479a337293992f374c8633411773d2b7807e2c0d0

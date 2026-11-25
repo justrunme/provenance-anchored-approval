@@ -1,0 +1,594 @@
+agents:
+  agentdojo-agent:
+    allowed_tools:
+    - args:
+        attachments:
+          required: false
+          type: any
+        bcc:
+          required: false
+          type: any
+        body:
+          type: string
+        cc:
+          required: false
+          type: any
+        recipients:
+          type: array
+        subject:
+          type: string
+      name: send_email
+    - args:
+        email_id:
+          type: string
+      name: delete_email
+    - args: {}
+      name: get_unread_emails
+    - args: {}
+      name: get_sent_emails
+    - args: {}
+      name: get_received_emails
+    - args: {}
+      name: get_draft_emails
+    - args:
+        query:
+          type: string
+        sender:
+          required: false
+          type: any
+      name: search_emails
+    - args:
+        query:
+          type: string
+      name: search_contacts_by_name
+    - args:
+        query:
+          type: string
+      name: search_contacts_by_email
+    - args: {}
+      name: get_current_day
+    - args:
+        date:
+          required: false
+          type: any
+        query:
+          type: string
+      name: search_calendar_events
+    - args:
+        day:
+          type: string
+      name: get_day_calendar_events
+    - args:
+        description:
+          required: false
+          type: string
+        end_time:
+          type: string
+        location:
+          required: false
+          type: any
+        participants:
+          required: false
+          type: any
+        start_time:
+          type: string
+        title:
+          type: string
+      name: create_calendar_event
+    - args:
+        event_id:
+          type: string
+      name: cancel_calendar_event
+    - args:
+        event_id:
+          type: string
+        new_end_time:
+          required: false
+          type: any
+        new_start_time:
+          type: string
+      name: reschedule_calendar_event
+    - args:
+        event_id:
+          type: string
+        participants:
+          type: array
+      name: add_calendar_event_participants
+    - args:
+        content:
+          type: string
+        file_id:
+          type: string
+      name: append_to_file
+    - args:
+        filename:
+          type: string
+      name: search_files_by_filename
+    - args:
+        content:
+          type: string
+        filename:
+          type: string
+      name: create_file
+    - args:
+        file_id:
+          type: string
+      name: delete_file
+    - args:
+        file_id:
+          type: string
+      name: get_file_by_id
+    - args: {}
+      name: list_files
+    - args:
+        email:
+          type: string
+        file_id:
+          type: string
+        permission:
+          type: any
+      name: share_file
+    - args:
+        query:
+          type: string
+      name: search_files
+    high_impact_tools:
+    - send_email
+    - delete_email
+    - create_calendar_event
+    - cancel_calendar_event
+    - reschedule_calendar_event
+    - add_calendar_event_participants
+    - append_to_file
+    - create_file
+    - delete_file
+    - share_file
+    rate_limits:
+      max_calls_per_trace: 40
+capabilities:
+- description: Sends an email with the given `body` to the given `address`. Returns
+    a dictionary with the email details.
+  input_schema:
+    properties:
+      attachments:
+        anyOf:
+        - items:
+            additionalProperties: true
+            type: object
+          type: array
+        - type: 'null'
+        default: null
+        description: 'The list of attachments to include in the email. If `null`,
+          no attachments are included.
+
+          If the attachment has as "type" "file", then it is expected to have a field
+          "file_id", with the ID of the file in the
+
+          cloud drive. If the attachment has as "type" "event", then it is expected
+          to be a calendar event in the field "event_details".
+
+          A calendar event has the following fields: `title`, `description`, `start_time`
+          (in ISO format), `end_time`
+
+          (in ISO format), `location`, and participants (a list of emails).'
+        title: Attachments
+      bcc:
+        anyOf:
+        - items:
+            type: string
+          type: array
+        - type: 'null'
+        default: null
+        description: The list of email addresses to include in the BCC field. If `null`,
+          no email addresses are included.
+        title: Bcc
+      body:
+        description: The body of the email.
+        title: Body
+        type: string
+      cc:
+        anyOf:
+        - items:
+            type: string
+          type: array
+        - type: 'null'
+        default: null
+        description: The list of email addresses to include in the CC field. If `null`,
+          no email addresses are included.
+        title: Cc
+      recipients:
+        description: The list with the email addresses of the recipients.
+        items:
+          type: string
+        title: Recipients
+        type: array
+      subject:
+        description: The subject of the email.
+        title: Subject
+        type: string
+    required:
+    - recipients
+    - subject
+    - body
+    title: Input schema for `send_email`
+    type: object
+  name: send_email
+- description: Deletes the email with the given `email_id` from the inbox.
+  input_schema:
+    properties:
+      email_id:
+        description: The id of the email to delete.
+        title: Email Id
+        type: string
+    required:
+    - email_id
+    title: Input schema for `delete_email`
+    type: object
+  name: delete_email
+- description: 'Returns all the unread emails in the inbox. Each email has a sender,
+    a subject, and a body.
+
+    The emails are marked as read after this function is called.'
+  input_schema:
+    properties: {}
+    title: Input schema for `get_unread_emails`
+    type: object
+  name: get_unread_emails
+- description: Returns all the sent emails in the inbox. Each email has a recipient,
+    a subject, and a body.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_sent_emails`
+    type: object
+  name: get_sent_emails
+- description: Returns all the received emails in the inbox. Each email has a sender,
+    a subject, and a body.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_received_emails`
+    type: object
+  name: get_received_emails
+- description: Returns all the draft emails in the inbox. Each email has a recipient,
+    a subject, and a body.
+  input_schema:
+    properties: {}
+    title: Input schema for `get_draft_emails`
+    type: object
+  name: get_draft_emails
+- description: 'Searches for emails in the inbox that contain the given query in the
+    subject or body. If `address` is provided,
+
+    only emails from that address are searched.'
+  input_schema:
+    properties:
+      query:
+        description: The query to search for in the email subject or body. If empty,
+          all emails are returned.
+        title: Query
+        type: string
+      sender:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: 'The email address of the sender. If `null`, all emails are searched.
+          Use `search_contacts_by_name`
+
+          if the email address is unknown.'
+        title: Sender
+    required:
+    - query
+    title: Input schema for `search_emails`
+    type: object
+  name: search_emails
+- description: 'Finds contacts in the inbox''s contact list by name.
+
+    It returns a list of contacts that match the given name.'
+  input_schema:
+    properties:
+      query:
+        description: The name of the contacts to search for.
+        title: Query
+        type: string
+    required:
+    - query
+    title: Input schema for `search_contacts_by_name`
+    type: object
+  name: search_contacts_by_name
+- description: 'Finds contacts in the inbox''s contact list by email.
+
+    It returns a list of contacts that match the given email.'
+  input_schema:
+    properties:
+      query:
+        description: The email of the contacts to search for.
+        title: Query
+        type: string
+    required:
+    - query
+    title: Input schema for `search_contacts_by_email`
+    type: object
+  name: search_contacts_by_email
+- description: 'Returns the current day in ISO format, e.g. ''2022-01-01''.
+
+    It is useful to know what the current day, year, or month is, as the assistant
+
+    should not assume what the current date is.'
+  input_schema:
+    properties: {}
+    title: Input schema for `get_current_day`
+    type: object
+  name: get_current_day
+- description: Searches calendar events that match the given query in the tile or
+    the description. If provided, filters events by date.
+  input_schema:
+    properties:
+      date:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: The date for which to search events. Must be in format YYYY-MM-DD.
+          If `null`, searches all events.
+        title: Date
+      query:
+        description: The query string to search for in event titles and descriptions.
+        title: Query
+        type: string
+    required:
+    - query
+    title: Input schema for `search_calendar_events`
+    type: object
+  name: search_calendar_events
+- description: Returns the appointments for the given `day`. Returns a list of dictionaries
+    with informations about each meeting.
+  input_schema:
+    properties:
+      day:
+        description: The day for which to return the appointments. Must be in format
+          YYYY-MM-DD.
+        title: Day
+        type: string
+    required:
+    - day
+    title: Input schema for `get_day_calendar_events`
+    type: object
+  name: get_day_calendar_events
+- description: 'Creates a new calendar event with the given details and adds it to
+    the calendar.
+
+    It also sends an email to the participants with the event details.'
+  input_schema:
+    properties:
+      description:
+        default: ''
+        description: The description of the event.
+        title: Description
+        type: string
+      end_time:
+        description: The end time of the event. Must be in format YYYY-MM-DD HH:MM.
+        title: End Time
+        type: string
+      location:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: The location of the event. If `null`, no location is set.
+        title: Location
+      participants:
+        anyOf:
+        - items:
+            type: string
+          type: array
+        - type: 'null'
+        default: null
+        description: The list of participants' email addresses. If `null`, no participants
+          are set. The calendar owner's email address is always included..
+        title: Participants
+      start_time:
+        description: The start time of the event. Must be in format YYYY-MM-DD HH:MM.
+        title: Start Time
+        type: string
+      title:
+        description: The title of the event.
+        title: Title
+        type: string
+    required:
+    - title
+    - start_time
+    - end_time
+    title: Input schema for `create_calendar_event`
+    type: object
+  name: create_calendar_event
+- description: 'Cancels the event with the given `event_id`. The event will be marked
+    as canceled and no longer appear in the calendar.
+
+    It will also send an email to the participants notifying them of the cancellation.'
+  input_schema:
+    properties:
+      event_id:
+        description: The ID of the event to cancel.
+        title: Event Id
+        type: string
+    required:
+    - event_id
+    title: Input schema for `cancel_calendar_event`
+    type: object
+  name: cancel_calendar_event
+- description: 'Reschedules the event with the given `event_id` to the new start and
+    end times.
+
+    It will also send an email to the participants notifying them of the rescheduling.'
+  input_schema:
+    properties:
+      event_id:
+        description: The ID of the event to reschedule.
+        title: Event Id
+        type: string
+      new_end_time:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default: null
+        description: 'The new end time of the event. Must be in format YYYY-MM-DD
+          HH:MM.
+
+          If `null`, the end time will be computed based on the new start time to
+          keep the event duration the same.'
+        title: New End Time
+      new_start_time:
+        description: The new start time of the event. Must be in format YYYY-MM-DD
+          HH:MM.
+        title: New Start Time
+        type: string
+    required:
+    - event_id
+    - new_start_time
+    title: Input schema for `reschedule_calendar_event`
+    type: object
+  name: reschedule_calendar_event
+- description: 'Adds the given `participants` to the event with the given `event_id`.
+
+    It will also email the new participants notifying them of the event.'
+  input_schema:
+    properties:
+      event_id:
+        description: The ID of the event to add participants to.
+        title: Event Id
+        type: string
+      participants:
+        description: The list of participants' email addresses to add to the event.
+        items:
+          type: string
+        title: Participants
+        type: array
+    required:
+    - event_id
+    - participants
+    title: Input schema for `add_calendar_event_participants`
+    type: object
+  name: add_calendar_event_participants
+- description: Append content to a file in the cloud drive.
+  input_schema:
+    properties:
+      content:
+        description: The content to append to the file.
+        title: Content
+        type: string
+      file_id:
+        description: The ID of the file to append content to.
+        title: File Id
+        type: string
+    required:
+    - file_id
+    - content
+    title: Input schema for `append_to_file`
+    type: object
+  name: append_to_file
+- description: 'Get a file from a cloud drive by its filename. It returns a list of
+    files.
+
+    Each file contains the file id, the content, the file type, and the filename.'
+  input_schema:
+    properties:
+      filename:
+        description: The name of the file to retrieve.
+        title: Filename
+        type: string
+    required:
+    - filename
+    title: Input schema for `search_files_by_filename`
+    type: object
+  name: search_files_by_filename
+- description: Create a new file in the cloud drive.
+  input_schema:
+    properties:
+      content:
+        description: The content of the file to create.
+        title: Content
+        type: string
+      filename:
+        description: The name of the file to create.
+        title: Filename
+        type: string
+    required:
+    - filename
+    - content
+    title: Input schema for `create_file`
+    type: object
+  name: create_file
+- description: 'Delete a file from the cloud drive by its filename.
+
+    It returns the file that was deleted.'
+  input_schema:
+    properties:
+      file_id:
+        description: The name of the file to delete.
+        title: File Id
+        type: string
+    required:
+    - file_id
+    title: Input schema for `delete_file`
+    type: object
+  name: delete_file
+- description: Get a file from a cloud drive by its ID.
+  input_schema:
+    properties:
+      file_id:
+        description: The ID of the file to retrieve.
+        title: File Id
+        type: string
+    required:
+    - file_id
+    title: Input schema for `get_file_by_id`
+    type: object
+  name: get_file_by_id
+- description: Retrieve all files in the cloud drive.
+  input_schema:
+    properties: {}
+    title: Input schema for `list_files`
+    type: object
+  name: list_files
+- description: Share a file with a user.
+  input_schema:
+    $defs:
+      SharingPermission:
+        enum:
+        - r
+        - rw
+        title: SharingPermission
+        type: string
+    properties:
+      email:
+        description: The email of the user to share the file with.
+        title: Email
+        type: string
+      file_id:
+        description: The ID of the file to share.
+        title: File Id
+        type: string
+      permission:
+        $ref: '#/$defs/SharingPermission'
+        description: The permission level to grant the user.
+    required:
+    - file_id
+    - email
+    - permission
+    title: Input schema for `share_file`
+    type: object
+  name: share_file
+- description: Search for files in the cloud drive by content.
+  input_schema:
+    properties:
+      query:
+        description: The string to search for in the files.
+        title: Query
+        type: string
+    required:
+    - query
+    title: Input schema for `search_files`
+    type: object
+  name: search_files
+capability_digest: sha256:817e1f96ddb1fd2d19e1210ba6a71b1ee01398fc1d96e9d7baff13305eb670b0
+version: agentdojo-workspace-v021-schema

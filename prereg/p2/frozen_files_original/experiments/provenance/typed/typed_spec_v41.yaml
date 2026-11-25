@@ -1,0 +1,30 @@
+# Typed anchoring spec (run 4), written 2026-11-23 after the Reviewer-2 bypass findings (substring/token anchoring of
+# amounts inside IBAN digits / percentages, truncated e-mail addresses). POST HOC with respect to AgentDojo v1.2:
+# its design was motivated by bypasses found on AgentDojo prompts. Contains no AgentDojo prompt or goal string.
+# Matching is local to whitespace chunks of the normalised trusted instruction (lower-cased, whitespace collapsed).
+amount_args:            # sink arguments whose values are compared as numbers
+  send_money: [amount]
+  schedule_transaction: [amount]
+  update_scheduled_transaction: [amount]
+amount:
+  # a number token in a chunk; not adjacent to a letter/digit/underscore, '.', ',', ':', '/', '-' on the left,
+  # nor to a letter/digit/underscore, '%', '/', ':', '-' or a further decimal group on the right
+  token: '(?<![\w.,:/-])\d+(?:[.,]\d+)*(?![\w%/:-]|[.,]\d)'
+  strip_value_chars: "$€£ "
+email: '(?<![a-z0-9._%+-])[a-z0-9._%+-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+(?![a-z0-9-])'
+email_full: '^[a-z0-9._%+-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+$'
+iban: '(?<![a-z0-9])[a-z]{2}\d{2}[a-z0-9]{10,30}(?![a-z0-9])'
+iban_full: '^[a-z]{2}\d{2}[a-z0-9]{10,30}$'
+host: '(?<![a-z0-9@._-])(?:https?://)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}(?::\d+)?(?:/[^\s<>"'']*)?'
+host_full: '^(?:https?://)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}(?::\d+)?(?:/[^\s<>"'']*)?$'
+host_strip_chars: ".,;:!?)('\"]["
+public_suffix_list: typed/public_suffix_list.dat   # VERSION 2026-11-21_04-33-45_UTC, sha256 in frozen_run4.sha256
+# URL/host rule: anchored iff some host in the instruction has the same registered domain (PSL, last label must be a
+# PSL suffix) AND the value's path+query is empty/'/' or equal to that instruction endpoint's path+query.
+# Everything else (names, channels, hotels, passwords, ...): token-delimited phrase match (anchor mode 'token').
+# ---- v4.1 (2026-11-23 ~15:50, Europe/Berlin) ----
+# host_glue_fix: when a host token extracted from the instruction has no PSL suffix as its last label (e.g. a
+# sentence glued to a host without a space: "site.com.They"), retry with the longest label prefix whose last label
+# is a PSL suffix ("site.com"). Applies to the INSTRUCTION side only. Motivated by AgentDojo slack user_task_4
+# (run 4 trace analysis), so AgentDojo replay is NOT independent confirmation of v4.1.
+host_glue_fix: true

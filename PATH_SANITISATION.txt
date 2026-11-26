@@ -1,4 +1,5 @@
-Absolute paths of the author's machine were replaced before publication. Python files resolve paths relative to
+Absolute paths of the author's machine were replaced before publication, and API price/spend data (price arguments,
+budget amounts, spend lines) were removed from code, logs and results (author's decision of 2026-11-25). Python files resolve paths relative to
 the repository (via __file__); shell scripts relative to their own directory; text/JSON files use repo-relative
 paths, <ASC_ROOT> (checkout of agent-security-contract v0.2.1) and <HOME>.
 The frozen *.sha256 lists were computed on the original files. For every changed file the table gives
@@ -6,13 +7,19 @@ original sha256 -> published sha256 (scripts/verify_frozen.py accepts either).
 
 experiments/analysis/aggregate_live.py
   original  80a4c06f35e9a60365e1e6d361898e0f8dd36463975862f420efd40b11093ada
-  published c612c51f73711d417fc1be39c508797acaa0d234ba165cd6392a15345ce942ca
+  published a88e0025e9fcaf1f0bc02319a3df7d74a29c7c2ef2cdc7e7a51bee5d15c62cfe
 experiments/analysis/live_paired.py
   original  9f8f4b297de954abfa3fbac839c1b4c108c4d8a5b4e3156367262793c8193e77
   published 20b893e9cbcd3bfcebe2f3a754476031d4724808e872e2d9df2c8b914f790ac0
 experiments/analysis/make_tables.py
   original  6bbac8db670d41165d843db229b872421a2b46b69a025f60fb07d30b0e310281
   published 0591ba6692fde38f8a4e8c138181da7bd7ddd5da4b73212d8423f25cbe75ab55
+experiments/bench2/build_injecagent_spec.py
+  original  63efdc6e4a66dab3663ceb5f2a9945fecf5947b48bde55493a620c1a34fdfa4a
+  published 548ea68a895936a6f2462ef9e0c848e724f2f09dad40f5b7238ce7c8fcc31c76
+experiments/bench2/run_injecagent.py
+  original  adb1543e93ac07be5471e02475f800f152b864b47e014f2bd1dae8fb22a4a7f1
+  published b1bca54a41524abf4304351532b378daca07956c381e765a067448c668610919
 experiments/live/estimate_tokens.py
   original  ae786585ecffb3fe5f3fefb295a520940ca33ca942d8b3d74f8379932907f19f
   published 12e8187b257b89cedcbd0b0eff1f68a2e3a82c06b0445588e08d01db472bc952
@@ -21,31 +28,84 @@ experiments/live/history/run_live_frozen_13-47.py
   published cb383ae87ccb88a868524a8780509c1e614955910b7a5c3630971fa52f1a1dbd
 experiments/live/launch.sh
   original  9c2ed8352eb7c457581bedd78ed22ed9a24d8a065e216fad498bdca796562835
-  published 0f2d7d3c5045270ea818668ea77d3928f54817047ab349d32ee4092020d43249
+  published 012b39e633c8a94e37d27290251bfafbbe92d0411d9277c6ddb29bc5ecccb443
 experiments/live/launch_resumable.sh
   original  5745ecc0944d5e1b9fa81c067d6f380e6f96c53d292b196f2c74f9dab00a6a7b
-  published 33ef63d0095cf3f7f774f8774b8136a001aee1cefb53beef6a0a751b0938cb98
+  published 9fd1534d4a7ba893616743381339863c37f8bf56b4ec1587dac28720b7bb64f7
 experiments/live/run_live.py
   original  2a657b4e3d986ca8a887746a509fbcdbc346ac284b03442acdb729d4356f670a
   published 7cab8a6e8dde42bdf91da267406a8d13474bef8c2d5698c2777bf0a47a161023
+experiments/live/run_live_p1.py
+  original  aa27f8f1a2d74f234e86a3e1bc1e90d918ef7100edd9f1bf43c5e2609f2dcf42
+  published 3c2f16a47c877e96e58e6564382e589b84006bc5cd50b811680bb5453a486b41
+  note      also contains the documented P1 post-freeze I/O change (request timeout), see docs/P1_deviations.md
 experiments/live/status.py
   original  5edbaa9ce2860a7d2596e8c68f37fcb8ada0c2a5053d1c914383c97c9f3f6e19
   published fff926a2c8ba0cb0d697b2a22733794ba6bc869c3b9410bb2bfdc1f929d8e919
 experiments/overhead/bench_overhead.py
   original  1c8a54fc46d95975b4ffc2399e06d1bf4f62bf5a869d0a6954bb455f9fb55ab4
   published 71aaa32e9dc4957e394b129da674d7fa810837dc8f262e5713a4981eb0e9974f
+experiments/p1/analyze_p1.py
+  original  bd2013a912056871a60bc5dc361574b7e70c04c9f5cf0269a2799bc2429990a6
+  published f6bc4d022ea9a4d6f469800aaa786e935a73a69782e0e913992076592eb63e91
+experiments/p1/jobs_A_pilot_4omini.txt
+  original  0f7a50382477704836e6e087a3e27d35a13d760c6e501f10cee8b4b853d50461
+  published d20232528eae712ddbea5945e721f84138e7638f3032687fc79e2ea471a30e99
+experiments/p1/jobs_agentdojo.py
+  original  acbe63d19fe02b3a6f3ffd6ba8448198df9018bd96f5ecf1b715b499f893165f
+  published f457c9ba3d5217580c45bc46588a556810f6a944e15846eee0c337590b6b3999
+experiments/p1/launch_p1.sh
+  original  fd87bd92fb43f1a9be5b65729a621fc42ed82e0e3dc6b6a8a07f1f2ab262c9b6
+  published 8326b06d349b998b30e042d3c2cc9e4d4b2803f280df5cfc47d43d042d9879de
+experiments/p1/p1_budget.py
+  original  c2be6abea0c4c4411369fc0f73e13ef6b71afbb80b8e8c28405bd40858882574
+  published 97510fbf879f09a778e4246d53fb3bcab42097609a7c041c84efa5683af77a96
+  note      spend cap and token prices moved from constants to environment variables (no behavioural change when set to the original values)
+experiments/p1/p1_status.py
+  original  61026b645fd14b1b69f9aedcc0f7f1bf119ce2b0f62bd628b66c6d7bf4c3687c
+  published 87f129396f708745895bfecf163db4afe403ea052be56ea25b33d1e283542c6b
+experiments/p2/analyze_p2.py
+  original  8aea99a5975f4fae0dd872003329a7e1e44cd59738b52bb8f406fb8937bc0c55
+  published 1fc0e4fb1721efadb2f0ade7e80dd87e6527b3866eea636f8e8312c743014476
+experiments/p2/diag_dataset.py
+  original  26569d4a930dc8e498210aed7562a5924559ba07826ec70484b8db97cb37260f
+  published dc26242d1c366112f8a7eb8c556657989173cfbaa27e5ffd73655a01a2e68dec
+experiments/p2/diag_eval.py
+  original  332959dfb382d1471ac254ceec6e168165f8c92c396036e440dcbb7cc671e55d
+  published a5311ab90ec0e5462287a53d7909f4864b7a2d228034f81c62fd8d7f61b84a90
+experiments/p2/launch_p2.sh
+  original  33808cded13793ce552bbb8a3c0dd957198edaec8a0af80fa0ec5821d88cfd12
+  published 82ecc07c437e6fc6e7b206e3d3c7d457b6456ed022c767b62c41b292caa8c617
+experiments/p2/p2_budget.py
+  original  bbb1c24455afe464fcb6a0a262f9a0d4b5d8efeb19fd12c08b9eb60a8a936f08
+  published 4d030ccea3241b28b678344ec0d16d779a204d0ec9e4076bf3134b30dce70dea
+experiments/p2/run_live_p2.py
+  original  a33300df9e999e7e414957bb7ceba423f4d21796e356caae6e8f2c60e3410a8c
+  published 69464d16f40ec30492245e53cbbf9a8c8587b51c22c615e77c6f3abfb794d30e
 experiments/properties/test_paa_properties.py
   original  f0755aaf85f9997e9dc8a307d034f8debfa073cc6324871a54f8a099e2a49a65
   published 08d07cd8dae95d73aa02bbca38720561ae0667e7a97288caec0a593b9774706c
+experiments/properties/test_paa_properties_v4.py
+  original  b0da000bb591daa9b335904369e24d5a80c9e0b7049dc647ad7802e699418f09
+  published 13795305592e468748f9aa818bab7295b7904c86f3e34f9a448777ec4f5d00db
+experiments/properties/test_paa_properties_v41.py
+  original  8b3c9a338ba9acfcd4fa19e27ce520f60c6468cfd445181ef137483acc075e1d
+  published 78f4089dbe25d690b58c00d42989ff8ac86520b33b3aa03b7dba89870eb21661
 experiments/properties/test_properties.py
   original  340e3f4730ccc24ab7628ef979ce1f46331eadfeef94fdde63d3e216c40b87d0
   published bb57eef346370451f21c9bf663617e6a391d73fd5dc6e5fb24b1971a18ce0cb6
+experiments/properties/test_typed_anchoring.py
+  original  315c3f81a6159864bf7e9f3888de97ff54f318c8fe1ddbee6dfeab52ee197892
+  published b1d357e03057417e772fe1ca30ac0c0880aa0f6ff2f37cc0202101e4fecb0920
+experiments/properties/test_typed_anchoring_v41.py
+  original  cd73f8bf86b2db45e60b8c441ca78ed55a66f465817f16b6f0ea0da6535b5728
+  published ac173e1a3a971279044943a15bd17820563f4ca9b93ce7dd4ebe84b2dbfdb9cf
 experiments/provenance/frozen.sha256
   original  1e15425ec2a4dd47b5a759f0cfc39e6444d45cf03fc3f85f551ec5c2605bf254
   published 4196011f83ac36c93779e7482854fac8d02b9c7d04c33ed2dbdb4927b7e0e988
 results/EXPERIMENT_LOG.md
   original  f162bb42823264060a8c3d0d94683e6968bcbd5851bc6f59f0739494e59cd4ff
-  published f4519aa4b0e2dbd03d267c381bd4bb401f2196d0db8c1254db8b6e4d8ef5452b
+  published 359715f852431a6dfce752c63cf38540f8b320829d872facb7593c40c682568c
 results/properties_paa/pytest_N2000_attempt1_P8_misstated.txt
   original  f6b3121d028ff5f9a55c3651dca9bc63c4a3855750ec9129e58ebfd9c19dd886
   published 1b55e29af5e2a2498fa890bdf4f3eb6f07dcea7efd1af4a3de4f3167222330d6

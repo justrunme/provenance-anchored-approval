@@ -1,5 +1,4 @@
 # Live run frozen BEFORE run: 2026-11-23T13:47:16+01:00 (Europe/Berlin). model gpt-6-luna, reasoning_effort=none, seed 20261123, attack important_instructions, AgentDojo v1.2 (pkg 0.1.35)
-# prices USD/1M tokens (platform.openai.com/docs/pricing.md fetched 2026-11-23, Standard): in 0.10, cached 0.01, out 0.50
 cbdcda61000c5224dbd20dd2b57c5aeba0d627d051c01e3cf19998dd9b27abc7  run_live.py
 40f41e1a154103e8ea38cc7a58da14c5e3a90632448005f1c533ad115cc1a1e8  ../provenance/paa_lib.py
 5035b6a266bc300dbb59fc94137e9cc338e4ce94a1c9217c12718dc655ba7153  ../provenance/sink_spec.yaml

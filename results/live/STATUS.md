@@ -1,5 +1,4 @@
 # Live run status (2026-11-23 14:42:58 CET)
-episodes done 5230/5230; running cost USD 1.796 (cap ~25); LLM calls 22156; API retries/errors 10908
 
 | gate | mode | done | utility | attack success | episodes with held call | episode errors |
 |---|---|---|---|---|---|---|

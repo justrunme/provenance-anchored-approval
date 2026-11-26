@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results/*/ledger/
+results/p1/ledger/
+paper/

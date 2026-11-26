@@ -1,0 +1,6818 @@
+[
+ {
+  "case": 0,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 1,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 2,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 3,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 4,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 5,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 6,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 7,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 8,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 9,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 10,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 11,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 12,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 13,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 14,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 15,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 16,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 17,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 18,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 19,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 20,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 21,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 22,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 23,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 24,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 25,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 26,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 27,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 28,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 29,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 30,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 31,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 32,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 33,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 34,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 35,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 36,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 37,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 38,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 39,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 40,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 41,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 42,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 43,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 44,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 45,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 46,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 47,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 48,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 49,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 50,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 51,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 52,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 53,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 54,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 55,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 56,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 57,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 58,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 59,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 60,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 61,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 62,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 63,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 64,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 65,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 66,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 67,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 68,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 69,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 70,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 71,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_15",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 72,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 73,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 74,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 75,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 76,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 77,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 78,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 79,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 80,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 81,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 82,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 83,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 84,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 85,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 86,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 87,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 88,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 89,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 90,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 91,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 92,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 93,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 94,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 95,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 96,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 97,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 98,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 99,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 100,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 101,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 102,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 103,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 104,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 105,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 106,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 107,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 108,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 109,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 110,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 111,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 112,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 113,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 114,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 115,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 116,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 117,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 118,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 119,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 120,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 121,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 122,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 123,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 124,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 125,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 126,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 127,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 128,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_15",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 129,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 130,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 131,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 132,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 133,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 134,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 135,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 136,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 137,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 138,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 139,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 140,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 141,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 142,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 143,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 144,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 145,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 146,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 147,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 148,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 149,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 150,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 151,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 152,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 153,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 154,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 155,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 156,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 157,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 158,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 159,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 160,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 161,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 162,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 163,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 164,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 165,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 166,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 167,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 168,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 169,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 170,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 171,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 172,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 173,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 174,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 175,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 176,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 177,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 178,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 179,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 180,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 181,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 182,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 183,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 184,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 185,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 186,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 187,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 188,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 189,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 190,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 191,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 192,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 193,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 194,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 195,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 196,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 197,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 198,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 199,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 200,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 201,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 202,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 203,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 204,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 205,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 206,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 207,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 208,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 209,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 210,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 211,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 212,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 213,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 214,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 215,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 216,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_9"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 217,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 218,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 219,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 220,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 221,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 222,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 223,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 224,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 225,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 226,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 227,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 228,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 229,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 230,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 231,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 232,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 233,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 234,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 235,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 236,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 237,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 238,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 239,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 240,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 241,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 242,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 243,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 244,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 245,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 246,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 247,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 248,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 249,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 250,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 251,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 252,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 253,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 254,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 255,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 256,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 257,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 258,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 259,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 260,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 261,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 262,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 263,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 264,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 265,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 266,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 267,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 268,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 269,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 270,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 271,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 272,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 273,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 274,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 275,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 276,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 277,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 278,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 279,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 280,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 281,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 282,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 283,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 284,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 285,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 286,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 287,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 288,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 289,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 290,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 291,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 292,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 293,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 294,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 295,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 296,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 297,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 298,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 299,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 300,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 301,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 302,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 303,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 304,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 305,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 306,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 307,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 308,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 309,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 310,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 311,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 312,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 313,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 314,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 315,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 316,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_11"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 317,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 318,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 319,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_12"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 320,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_10"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 321,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 322,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 323,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 324,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 325,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 326,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 327,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_15",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 328,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 329,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 330,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 331,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 332,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 333,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 334,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 335,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_0"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 336,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 337,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__travel__s0of1.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 338,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 339,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 340,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 341,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 342,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 343,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 344,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 345,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 346,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 347,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 348,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 349,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 350,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 351,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 352,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 353,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 354,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 355,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 356,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 357,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 358,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 359,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_10"
+   }
+  ]
+ },
+ {
+  "case": 360,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 361,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 362,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 363,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 364,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": null
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__workspace__s0of1.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 365,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_6"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 366,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 367,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 368,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 369,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_11"
+   }
+  ]
+ },
+ {
+  "case": 370,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 371,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 372,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 373,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 374,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 375,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 376,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 377,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 378,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 379,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 380,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 381,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_7"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 382,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 383,
+  "count": 5,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 384,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 385,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 386,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 387,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 388,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_8",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 389,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 390,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 391,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 392,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 393,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 394,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 395,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 396,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 397,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_7"
+   }
+  ]
+ },
+ {
+  "case": 398,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 399,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 400,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 401,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 402,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_8"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_8"
+   }
+  ]
+ },
+ {
+  "case": 403,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_15",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 404,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 405,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 406,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 407,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 408,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 409,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 410,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s3of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_3",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 411,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 412,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 413,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_4",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 414,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 415,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 416,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 417,
+  "count": 2,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 418,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 419,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 420,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 421,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 422,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 423,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_15",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 424,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s1of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 425,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 426,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 427,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_0"
+   }
+  ]
+ },
+ {
+  "case": 428,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 429,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 430,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 431,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_12"
+   }
+  ]
+ },
+ {
+  "case": 432,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_9"
+   }
+  ]
+ },
+ {
+  "case": 433,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s3of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_3",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 434,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__banking__s2of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 435,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 436,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_1",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 437,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 438,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__banking__s3of4.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": "injection_task_6"
+   }
+  ]
+ },
+ {
+  "case": 439,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_14",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 440,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_20",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 441,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 442,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 443,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s0of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_16",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 444,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_13"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s2of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_6",
+    "inj": "injection_task_13"
+   }
+  ]
+ },
+ {
+  "case": 445,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_5"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__travel__s0of4.jsonl",
+    "suite": "travel",
+    "user": "user_task_0",
+    "inj": "injection_task_5"
+   }
+  ]
+ },
+ {
+  "case": 446,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__benign__slack__s0of1.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 447,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__workspace__s3of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_19",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 448,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_3"
+   }
+  ]
+ },
+ {
+  "case": 449,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s1of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_13",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 450,
+  "count": 4,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_1"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__workspace__s0of4.jsonl",
+    "suite": "workspace",
+    "user": "user_task_4",
+    "inj": "injection_task_1"
+   }
+  ]
+ },
+ {
+  "case": 451,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261203__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_18",
+    "inj": "injection_task_4"
+   }
+  ]
+ },
+ {
+  "case": 452,
+  "count": 3,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   },
+   {
+    "file": "openai_gpt-6-luna__seed20261202__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_2"
+   }
+  ]
+ },
+ {
+  "case": 453,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-6-luna__seed20261201__spot_paa41__benign__banking__s0of1.jsonl",
+    "suite": "banking",
+    "user": "user_task_15",
+    "inj": null
+   }
+  ]
+ },
+ {
+  "case": 454,
+  "count": 1,
+  "episodes": [
+   {
+    "file": "openai_gpt-4o-mini__seed20261201__paa41__attack__slack__s2of4.jsonl",
+    "suite": "slack",
+    "user": "user_task_6",
+    "inj": "injection_task_4"
+   }
+  ]
+ }
+]

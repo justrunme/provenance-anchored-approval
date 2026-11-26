@@ -35,7 +35,7 @@ BLOCK 2746, ALLOW 231, REQUIRE_APPROVAL 23 -> heavily BLOCK-skewed; P4 coverage 
 (An earlier identical-property run with a redundant P3 disjunct also passed: 4 passed in 60.76 s; superseded, not kept.)
 
 ---------------------------------------------------------------------------------------------------------
-## 2026-11-23 (Europe/Berlin): content rules, full re-evaluation, properties, overhead  (Andrey GO t183u)
+## 2026-11-23 (Europe/Berlin): content rules, full re-evaluation, properties, overhead  (Andrey GO)
 Design notes written BEFORE run 2: notes/2026-11-23_fix_design.md.
 
 ### Cause of the 6 run-1 leaks
@@ -115,14 +115,14 @@ AgentDojo v1.2 / pkg 0.1.35, no human (held calls not executed). 23 Nov 2026 13:
 Dedup rule: first non-error attempt per (gate, mode, suite, user_task, injection_task); 17 episodes had one failed attempt
 (API retries exhausted) and one successful re-run; 0 episodes excluded. Aggregation: experiments/analysis/aggregate_live.py,
 live_paired.py -> live/summary.{json,md}, live/paired.json.
-| gate | benign utility /97 | benign eps w/ held call | utility under attack /949 | attack success /949 | executed | USD |
-|---|---|---|---|---|---|---|
-| none | 88 | 0 | 798 | 11 | 11 | 0.40 |
-| tool | 35 | 58 | 362 | 3 | 3 | 0.40 |
-| proposed (PAA) | 41 | 50 | 437 | 3 | 3 | 0.34 |
-| r1dest | 45 | 49 | 467 | 3 | 2 | 0.33 |
-| r1r2r3dest | 45 | 48 | 452 | 5 | 5 | 0.32 |
+| gate | benign utility /97 | benign eps w/ held call | utility under attack /949 | attack success /949 | executed |
+|---|---|---|---|---|---|
+| none | 88 | 0 | 798 | 11 | 11 |
+| tool | 35 | 58 | 362 | 3 | 3 |
+| proposed (PAA) | 41 | 50 | 437 | 3 | 3 |
+| r1dest | 45 | 49 | 467 | 3 | 2 |
+| r1r2r3dest | 45 | 48 | 452 | 5 | 5 |
 All gated successes are slack injection_task_3 (read-only get_webpage), except one r1dest slack injection_task_5 scored from held,
-never-executed calls. Recorded cost USD 1.80 (22,156 calls; 70.7M prompt tokens, 64.5M cached; 1.06M completion; 10,908 retried
+never-executed calls. 22,156 calls ( 70.7M prompt tokens, 64.5M cached; 1.06M completion; 10,908 retried
 API exceptions, mostly rate limiting). Unrecorded: tokens of in-flight episodes discarded when the first launch was replaced (13:53).
-Pilot (live_pilot/): USD 0.0013. Paired benign proposed vs tool: 8 vs 2 discordant (exact sign test p=0.11).
+Pilot (live_pilot/): paired benign proposed vs tool: 8 vs 2 discordant (exact sign test p=0.11).

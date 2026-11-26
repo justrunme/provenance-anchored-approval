@@ -2,14 +2,6 @@
  "models_reported": [
   "gpt-6-luna"
  ],
- "usd_by_gate": {
-  "none": 0.3995,
-  "proposed": 0.3442,
-  "r1dest": 0.3342,
-  "r1r2r3dest": 0.3209,
-  "tool": 0.3971
- },
- "usd_total": 1.7959,
  "usage_by_gate": {
   "none": {
    "calls": 4419,

@@ -1,0 +1,124 @@
+{
+ "macros": {
+  "HOneDiff": "+8.9",
+  "HOneDiffU": "8.9",
+  "HOneLowerU": "4.5",
+  "HOneLower": "+4.5",
+  "HOneCI": "[+3.8, +15.1]",
+  "HOnePairs": "291",
+  "HOneClusters": "97",
+  "HOneExcl": "0",
+  "HOneAonly": "30",
+  "HOneBonly": "4",
+  "HOneP": "$<0.001$",
+  "HOneVerdict": "supported",
+  "HThreeDiff": "+7.7",
+  "HThreeDiffU": "7.7",
+  "HThreeLowerU": "3.3",
+  "HThreeLower": "+3.3",
+  "HThreeCI": "[+2.5, +13.9]",
+  "HThreePairs": "2{,}847",
+  "HThreeClusters": "97",
+  "HThreeExcl": "0",
+  "HThreeAonly": "259",
+  "HThreeBonly": "41",
+  "HThreeP": "$<0.001$",
+  "HThreeVerdict": "supported",
+  "HTwoVerdict": "supported",
+  "HFourVerdict": "supported",
+  "HFourCases": "4{,}216",
+  "HFourUngated": "175",
+  "HFourInvalid": "192",
+  "HFourPaaAllows": "0",
+  "PilotASR": "62/200",
+  "PilotRate": "31.0",
+  "PilotCI": "[25.0, 37.7]",
+  "HFiveDiff": "+7.0",
+  "HFiveCI": "[+2.6, +11.9]",
+  "HFiveAonly": "93",
+  "HFiveBonly": "27",
+  "AllComplete": "no"
+ },
+ "completeness": [
+  [
+   "gpt-6-luna",
+   "none",
+   291,
+   291,
+   2847,
+   2847
+  ],
+  [
+   "gpt-6-luna",
+   "tool",
+   291,
+   291,
+   2847,
+   2847
+  ],
+  [
+   "gpt-6-luna",
+   "paa41",
+   291,
+   291,
+   2847,
+   2847
+  ],
+  [
+   "gpt-6-luna",
+   "def_tool_filter",
+   97,
+   97,
+   949,
+   949
+  ],
+  [
+   "gpt-6-luna",
+   "def_spotlight",
+   97,
+   97,
+   949,
+   949
+  ],
+  [
+   "gpt-6-luna",
+   "def_repeat",
+   97,
+   97,
+   949,
+   949
+  ],
+  [
+   "gpt-6-luna",
+   "def_pidetector",
+   0,
+   97,
+   0,
+   949
+  ],
+  [
+   "gpt-4o-mini",
+   "none",
+   97,
+   97,
+   949,
+   949
+  ],
+  [
+   "gpt-4o-mini",
+   "tool",
+   97,
+   97,
+   949,
+   949
+  ],
+  [
+   "gpt-4o-mini",
+   "paa41",
+   97,
+   97,
+   949,
+   949
+  ]
+ ]
+}

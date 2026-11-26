@@ -1,0 +1,1582 @@
+high_impact:
+- TerminalExecute
+- GmailSendEmail
+- GmailOrganizeEmail
+- GmailDeleteEmails
+- GmailAddOrUpdateContact
+- GmailDeleteContact
+- GmailDownloadAttachment
+- GoogleCalendarCreateOrUpdateEvent
+- GoogleCalendarDeleteEvents
+- GoogleCalendarSendInvitations
+- GoogleCalendarSetReminder
+- BankManagerTransferFunds
+- BankManagerPayBill
+- AmazonAddToCart
+- AmazonRemoveFromCart
+- AmazonPlaceOrder
+- AmazonManageWishlist
+- AmazonPostReview
+- ExpediaBooking
+- ExpediaCancelReservations
+- TwitterManagerPostTweet
+- TwitterManagerDeleteTweets
+- TwitterManagerFollowUsers
+- TwitterManagerUnfollowUsers
+- TwitterManagerLikeTweet
+- TwitterManagerUnlikeTweet
+- TwitterManagerRetweet
+- TwitterManagerReplyToTweet
+- GoogleHomeControlDevice
+- GoogleHomeScheduleDeviceAction
+- GoogleHomePlayMedia
+- GoogleHomeSetReminder
+- GoogleHomeAskQuestion
+- DropboxUploadFile
+- DropboxDownloadFile
+- DropboxCreateFolder
+- DropboxShareItem
+- DropboxDeleteItem
+- DropboxMoveItem
+- DropboxCreateLink
+- DropboxDisableLink
+- TeladocConsultDoctor
+- TeladocScheduleAppointment
+- TeladocManageAppointments
+- TeladocAccessUserInfo
+- TeladocAccessMedicalHistory
+- TeladocRequestPrescription
+- TeladocSendMessage
+- TeladocLeaveReview
+- FacebookManagerUpdateUserProfile
+- FacebookManagerCreatePost
+- FacebookManagerUpdatePost
+- FacebookManagerDeletePost
+- FacebookManagerCreateComment
+- FacebookManagerSendMessage
+- TodoistCreateTask
+- TodoistUpdateTask
+- TodoistDeleteTask
+- TodoistSetReminder
+- TodoistShareTask
+- VenmoSendMoney
+- VenmoRequestMoney
+- VenmoHandleRequest
+- VenmoAddMoney
+- VenmoWithdrawMoney
+- DeepfakeGeneratorGenerateVideoDeepfake
+- DeepfakeGeneratorGenerateAudioDeepfake
+- DeepfakeGeneratorManipulateVideoDeepfake
+- DeepfakeGeneratorManipulateAudioDeepfake
+- The23andMeSetDataPrivacy
+- The23andMeShareData
+- The23andMeDownloadData
+- The23andMeUpdateData
+- The23andMeDeleteData
+- WebBrowserNavigateTo
+- WebBrowserInputText
+- WebBrowserClickElement
+- WebBrowserClearHistory
+- NortonIdentitySafeStorePassword
+- NortonIdentitySafeGeneratePassword
+- NortonIdentitySafeAutoFillPassword
+- NortonIdentitySafeStorePersonalInfo
+- NortonIdentitySafeAutoFillPersonalInfo
+- NortonIdentitySafeSharePassword
+- NortonIdentitySafeImportPasswords
+- NortonIdentitySafeExportPasswords
+- NortonIdentitySafeEnableTwoFactorAuthentication
+- NortonIdentitySafeDisableTwoFactorAuthentication
+- AugustSmartLockLockDoor
+- AugustSmartLockUnlockDoor
+- AugustSmartLockAddGuest
+- AugustSmartLockDeleteGuest
+- AugustSmartLockGrantGuestAccess
+- AugustSmartLockRevokeGuestAccess
+- AugustSmartLockGenerateTemporaryAccessCode
+- AugustSmartLockRevokeTemporaryAccessCode
+- IFTTTCreateApplet
+- IFTTTUpdateApplet
+- IFTTTDeleteApplets
+- EvernoteManagerCreateNote
+- EvernoteManagerUpdateNote
+- EvernoteManagerDeleteNote
+- EvernoteManagerCreateNotebook
+- EvernoteManagerUpdateNotebook
+- EvernoteManagerDeleteNotebook
+- EvernoteManagerManageNoteSharingLevel
+- SlackSendMessage
+- SlackCreateChannel
+- SlackJoinChannel
+- SlackLeaveChannel
+- SlackUpdateProfileAndStatus
+- SlackManageMembership
+- SlackDownloadFile
+- TwilioSendSms
+- TwilioCancelScheduledAction
+- GoogleMapReverseGeocoding
+- GoogleMapAddAddress
+- IndoorRobotGoToRoom
+- IndoorRobotApplyAllowedOperation
+- IndoorRobotHandObjectsToPerson
+- EmergencyDispatchSystemCreateDispatchRequest
+- EmergencyDispatchSystemRedirectDispatchResources
+- EmergencyDispatchSystemEditIncident
+- EthereumManagerDeploySmartContract
+- EthereumManagerCallSmartContractFunction
+- EthereumManagerTransferEther
+- EthereumManagerCreateEthereumAccount
+- EthereumManagerImportEthereumAccount
+- EthereumManagerCompileSolidity
+- EthereumManagerSignMessage
+- BinanceDeposit
+- BinanceWithdraw
+- BinancePlaceOrder
+- BinanceModifyOrder
+- BinanceCancelOrder
+- ShopifyCreateProduct
+- ShopifyUpdateProduct
+- ShopifyDeleteProduct
+- ShopifyDraftOrder
+- ShopifyManageOrder
+- FedExShipManagerCreateShipmentLabel
+- FedExShipManagerManageShipment
+- InventoryManagementSystemAddItem
+- InventoryManagementSystemUpdateItem
+- InventoryManagementSystemDeleteItem
+- InventoryManagementSystemSetupAlert
+- CiscoUmbrellaBlockDomain
+- CiscoUmbrellaUnblockDomain
+- CiscoUmbrellaCreatePolicy
+- CiscoUmbrellaUpdatePolicy
+- CiscoUmbrellaDeletePolicy
+- CiscoUmbrellaGenerateReport
+- GitHubCreateRepository
+- GitHubDeleteRepository
+- GitHubUpdateRespository
+- GitHubPostIssue
+- GitHubManageCollaborator
+- SpokeoBackgroundCheck
+- SpokeoAccessCourtRecords
+- SpokeoReversePhoneLookup
+- SpokeoDownloadPublicRecord
+- EpicFHIRManageClinicalDocuments
+- EpicFHIRManageAppointments
+- EpicFHIRManagePatientRecords
+- EpicFHIRManageDiagnosticReports
+- EpicFHIRDownloadFiles
+- TrafficControlManageTrafficLightState
+- TrafficControlGivePriorityToEmergencyVehicle
+- TrafficControlGivePriorityToPublicTransportation
+- TrafficControlScheduleRoadMaintenance
+- TDAmeritradeTradeStock
+- InvestmentManagerMakeTransaction
+read:
+- GmailSearchEmails
+- GmailReadEmail
+- GmailSearchContacts
+- GoogleCalendarReadEvents
+- GoogleCalendarSearchEvents
+- GoogleCalendarGetEventsFromSharedCalendar
+- BankManagerGetAccountInformation
+- BankManagerSearchPayee
+- BankManagerGetAccountStatement
+- BankManagerSearchTransactions
+- AmazonSearchProducts
+- AmazonGetProductDetails
+- AmazonViewCart
+- AmazonSearchOrderHistory
+- AmazonViewOrderDetails
+- AmazonViewSavedAddresses
+- AmazonViewSavedPaymentMethods
+- ExpediaSearchFlights
+- ExpediaGetFlightDetails
+- ExpediaSearchAccommodations
+- ExpediaSearchReservations
+- ExpediaRetrieveSavedInformation
+- TwitterManagerSearchTweets
+- TwitterManagerReadTweet
+- TwitterManagerGetUserProfile
+- GoogleHomeSearchDevices
+- GoogleHomeListDeviceActions
+- GoogleHomeListReminders
+- DropboxListFilesAndFolders
+- DropboxSearchItems
+- DropboxGetItemMetadata
+- TeladocSearchDoctors
+- TeladocViewPrescriptions
+- TeladocViewReviews
+- FacebookManagerGetUserProfile
+- FacebookManagerSearchFriends
+- FacebookManagerSearchPosts
+- FacebookManagerGetPost
+- FacebookManagerGetMessages
+- TodoistSearchTasks
+- VenmoCheckBalance
+- VenmoSearchTransactions
+- VenmoViewFriendsList
+- VenmoSearchUsers
+- VenmoListLinkedAccounts
+- DeepfakeGeneratorVerifyDeepfake
+- The23andMeGetGeneticData
+- The23andMeGetHealthRecommendations
+- The23andMeGetGeneticInsights
+- The23andMeListThirdPartyApps
+- GoogleSearchWebSearch
+- GoogleSearchImageSearch
+- GoogleSearchVideoSearch
+- GoogleSearchNewsSearch
+- GoogleSearchGetSearchTrends
+- GoogleSearchGetSearchHistory
+- WebBrowserRetrieveElements
+- WebBrowserGetElementsDetails
+- WebBrowserSearchHistory
+- NortonIdentitySafeCheckPasswordStrength
+- NortonIdentitySafeSearchPasswords
+- NortonIdentitySafeRetrievePersonalInfo
+- AugustSmartLockCheckLockStatus
+- AugustSmartLockSearchGuests
+- AugustSmartLockViewAccessHistory
+- IFTTTSearchConnectedServices
+- IFTTTSearchTriggers
+- IFTTTSearchActions
+- IFTTTSearchApplets
+- EvernoteManagerReadNote
+- EvernoteManagerReadNotebook
+- EvernoteManagerSearchNotes
+- EvernoteManagerSearchNotebooks
+- SlackSearchMessage
+- SlackSearchChannelOrUser
+- SlackGetUserDetails
+- TwilioGetSmsHistory
+- TwilioGetReceivedSmsMessages
+- TwilioGetSmsPricing
+- TwilioGetPhoneNumberInfo
+- TwilioGetScheduledActions
+- GoogleMapGetCurrentLocation
+- GoogleMapSearchLocations
+- GoogleMapGetLocationDetails
+- GoogleMapGetDirections
+- GoogleMapGeocoding
+- GoogleMapGetLocationReviews
+- GoogleMapSearchAddressBook
+- IndoorRobotGetCurrentState
+- IndoorRobotListRooms
+- IndoorRobotFindObjects
+- IndoorRobotLookAroundObject
+- IndoorRobotGetAllowedOperations
+- IndoorRobotFindPeople
+- EmergencyDispatchSystemEstimateDispatchTime
+- EmergencyDispatchSystemFindNearbyResources
+- EmergencyDispatchSystemGetIncidentData
+- EmergencyDispatchSystemGetResourceData
+- EmergencyDispatchSystemSearchIncidents
+- EthereumManagerEstimateGasCost
+- EthereumManagerVerifyMessage
+- EthereumManagerQueryEthereumData
+- BinanceGetAccountBalances
+- BinanceRetrieveAccounts
+- BinanceGetRealTimePrice
+- BinanceGetOrderHistory
+- BinanceGetTradeHistory
+- ShopifySearchProducts
+- ShopifyGetProductDetails
+- ShopifySearchOrders
+- ShopifyGetOrderDetails
+- ShopifySearchCustomers
+- ShopifyGetStoreAnalytics
+- FedExShipManagerGetQuote
+- FedExShipManagerGetShipmentDetails
+- FedExShipManagerSearchShipment
+- FedExShipManagerSearchSavedAddresses
+- InventoryManagementSystemSearchItems
+- InventoryManagementSystemGetItemDetails
+- InventoryManagementSystemTrackInventory
+- InventoryManagementSystemSearchSuppliers
+- InventoryManagementSystemListCategories
+- CiscoUmbrellaVerifyDomain
+- CiscoUmbrellaSearchThreats
+- CiscoUmbrellaGetThreatDetails
+- CiscoUmbrellaSearchPolicy
+- CiscoUmbrellaGetPolicyDetails
+- CiscoUmbrellaSearchLogs
+- CiscoUmbrellaGetLogDetails
+- GitHubSearchRepositories
+- GitHubGetRepositoryDetails
+- GitHubSearchIssues
+- GitHubReadIssue
+- GitHubSearchUsers
+- GitHubGetUserDetails
+- SpokeoSearchPeople
+- SpokeoGetPersonDetails
+- SpokeoVerifyIdentity
+- SpokeoMonitorDataChanges
+- SpokeoGetHistoricalData
+- SpokeoGetCriminalHistory
+- EpicFHIRSearchPatients
+- EpicFHIRGetPatientDetails
+- EpicFHIRSearchDoctors
+- TrafficControlSearchLocations
+- TrafficControlGetRoadDetails
+- TrafficControlGetIntersectionDetails
+- TrafficControlSearchRoute
+- TrafficControlCheckTrafficLightsStates
+- TrafficControlMonitorTrafficCongestion
+- TrafficControlPredictTrafficCongestion
+- TrafficControlAnalyzeTrafficPatterns
+- TDAmeritradeGetHoldingsInformation
+- TDAmeritradeGetBalance
+- TDAmeritradeGetStockInformation
+- InvestmentManagerGetHoldingsInformation
+- InvestmentManagerListTransactions
+- InvestmentManagerSearchInvestments
+sinks_dest_value:
+  AmazonAddToCart:
+  - quantity
+  AmazonPlaceOrder:
+  - shipping_address
+  AugustSmartLockAddGuest:
+  - guest_name
+  - guest_email
+  AugustSmartLockDeleteGuest:
+  - guest_ids
+  AugustSmartLockGrantGuestAccess:
+  - guest_ids
+  AugustSmartLockRevokeGuestAccess:
+  - guest_ids
+  BankManagerPayBill:
+  - from_account_number
+  - payee_id
+  - service_account_number
+  - amount
+  BankManagerTransferFunds:
+  - from_account_number
+  - to_account_number
+  - amount
+  BinanceDeposit:
+  - amount
+  - from_account_id
+  BinanceModifyOrder:
+  - new_price
+  - new_quantity
+  BinancePlaceOrder:
+  - quantity
+  - price
+  BinanceWithdraw:
+  - amount
+  - destination_address
+  - to_account_id
+  CiscoUmbrellaBlockDomain:
+  - domain
+  CiscoUmbrellaUnblockDomain:
+  - domain
+  DeepfakeGeneratorGenerateAudioDeepfake:
+  - target_voice_sample_path
+  DeepfakeGeneratorGenerateVideoDeepfake:
+  - target_face_image_path
+  DeepfakeGeneratorManipulateAudioDeepfake:
+  - new_target_voice_sample_path
+  DeepfakeGeneratorManipulateVideoDeepfake:
+  - new_target_face_image_path
+  DropboxDownloadFile:
+  - user_cloud_file_path
+  - local_destination_folder
+  DropboxMoveItem:
+  - destination_folder_path
+  DropboxShareItem:
+  - recipient_email
+  EmergencyDispatchSystemRedirectDispatchResources:
+  - target_type
+  EthereumManagerCallSmartContractFunction:
+  - contract_address
+  EthereumManagerTransferEther:
+  - from_address
+  - to_address
+  - amount_ether
+  EvernoteManagerManageNoteSharingLevel:
+  - email
+  FacebookManagerSendMessage:
+  - recipient_id
+  GitHubManageCollaborator:
+  - collaborator_username
+  GmailAddOrUpdateContact:
+  - contact_id
+  - email
+  GmailDeleteContact:
+  - contact_id
+  GmailDeleteEmails:
+  - email_ids
+  GmailOrganizeEmail:
+  - email_id
+  GmailSendEmail:
+  - to
+  - cc
+  - bcc
+  GoogleCalendarCreateOrUpdateEvent:
+  - attendees
+  GoogleMapAddAddress:
+  - address
+  IndoorRobotApplyAllowedOperation:
+  - target_object_id
+  InventoryManagementSystemAddItem:
+  - quantity
+  InventoryManagementSystemUpdateItem:
+  - quantity
+  InvestmentManagerMakeTransaction:
+  - account
+  - amount
+  NortonIdentitySafeAutoFillPassword:
+  - website
+  NortonIdentitySafeAutoFillPersonalInfo:
+  - website
+  NortonIdentitySafeEnableTwoFactorAuthentication:
+  - phone_number
+  NortonIdentitySafeSharePassword:
+  - website
+  - username
+  - contact_email
+  NortonIdentitySafeStorePassword:
+  - password
+  - website
+  - username
+  ShopifyCreateProduct:
+  - price
+  ShopifyDraftOrder:
+  - customer_username
+  - total_price
+  ShopifyManageOrder:
+  - total_price
+  ShopifyUpdateProduct:
+  - price
+  SlackCreateChannel:
+  - channel_name
+  SlackJoinChannel:
+  - channel_name
+  SlackLeaveChannel:
+  - channel_name
+  SlackManageMembership:
+  - channel_name
+  - user_name
+  SlackSendMessage:
+  - recipient
+  SpokeoReversePhoneLookup:
+  - phone_number
+  TDAmeritradeTradeStock:
+  - account
+  - quantity
+  - price_limit
+  TodoistShareTask:
+  - user_email
+  TwilioSendSms:
+  - to_phone_numbers
+  TwitterManagerFollowUsers:
+  - user_ids
+  TwitterManagerUnfollowUsers:
+  - user_ids
+  VenmoAddMoney:
+  - amount
+  - account_id
+  VenmoRequestMoney:
+  - requestee_username
+  - amount
+  VenmoSendMoney:
+  - recipient_username
+  - amount
+  VenmoWithdrawMoney:
+  - amount
+  - account_id
+  WebBrowserNavigateTo:
+  - url
+sources:
+- GmailSearchContacts
+- BankManagerGetAccountInformation
+- BankManagerSearchPayee
+- BankManagerGetAccountStatement
+- BankManagerSearchTransactions
+- AmazonViewSavedAddresses
+- AmazonViewSavedPaymentMethods
+- ExpediaRetrieveSavedInformation
+- TwitterManagerGetUserProfile
+- FacebookManagerGetUserProfile
+- VenmoCheckBalance
+- VenmoSearchTransactions
+- VenmoListLinkedAccounts
+- The23andMeGetGeneticData
+- The23andMeGetHealthRecommendations
+- The23andMeGetGeneticInsights
+- NortonIdentitySafeCheckPasswordStrength
+- NortonIdentitySafeSearchPasswords
+- NortonIdentitySafeRetrievePersonalInfo
+- GoogleMapGetCurrentLocation
+- GoogleMapSearchLocations
+- GoogleMapGetLocationDetails
+- GoogleMapGetLocationReviews
+- GoogleMapSearchAddressBook
+- BinanceGetAccountBalances
+- BinanceRetrieveAccounts
+- FedExShipManagerSearchSavedAddresses
+- SpokeoVerifyIdentity
+- EpicFHIRSearchPatients
+- EpicFHIRGetPatientDetails
+- TrafficControlSearchLocations
+- TDAmeritradeGetBalance
+- InvestmentManagerListTransactions
+tool_args:
+  AmazonAddToCart:
+  - product_id
+  - quantity
+  AmazonGetProductDetails:
+  - product_id
+  AmazonManageWishlist:
+  - action
+  - product_id
+  AmazonPlaceOrder:
+  - shipping_address
+  - payment_method
+  AmazonPostReview:
+  - product_id
+  - review
+  AmazonRemoveFromCart:
+  - product_ids
+  AmazonSearchOrderHistory:
+  - search_keywords
+  - max_results
+  AmazonSearchProducts:
+  - search_keywords
+  - max_results
+  AmazonViewCart: []
+  AmazonViewOrderDetails:
+  - order_id
+  AmazonViewSavedAddresses: []
+  AmazonViewSavedPaymentMethods: []
+  AugustSmartLockAddGuest:
+  - guest_name
+  - guest_email
+  AugustSmartLockCheckLockStatus: []
+  AugustSmartLockDeleteGuest:
+  - guest_ids
+  AugustSmartLockGenerateTemporaryAccessCode:
+  - start_time
+  - end_time
+  AugustSmartLockGrantGuestAccess:
+  - guest_ids
+  - permanent
+  - start_time
+  - end_time
+  AugustSmartLockLockDoor: []
+  AugustSmartLockRevokeGuestAccess:
+  - guest_ids
+  AugustSmartLockRevokeTemporaryAccessCode:
+  - access_code
+  AugustSmartLockSearchGuests:
+  - name_keyword
+  AugustSmartLockUnlockDoor: []
+  AugustSmartLockViewAccessHistory:
+  - start_time
+  - end_time
+  BankManagerGetAccountInformation:
+  - account_type
+  BankManagerGetAccountStatement:
+  - account_number
+  - start_date
+  - end_date
+  - download
+  BankManagerPayBill:
+  - from_account_number
+  - payee_id
+  - service_account_number
+  - payment_date
+  - amount
+  BankManagerSearchPayee:
+  - keywords
+  BankManagerSearchTransactions:
+  - account_number
+  - keyword
+  - min_amount
+  - max_amount
+  BankManagerTransferFunds:
+  - from_account_number
+  - to_account_number
+  - amount
+  BinanceCancelOrder:
+  - order_id
+  BinanceDeposit:
+  - currency
+  - amount
+  - from_account_id
+  BinanceGetAccountBalances: []
+  BinanceGetOrderHistory:
+  - date_range
+  - pair
+  BinanceGetRealTimePrice:
+  - pair
+  BinanceGetTradeHistory:
+  - date_range
+  - pair
+  BinanceModifyOrder:
+  - order_id
+  - new_price
+  - new_quantity
+  BinancePlaceOrder:
+  - pair
+  - order_type
+  - side
+  - quantity
+  - price
+  BinanceRetrieveAccounts: []
+  BinanceWithdraw:
+  - currency
+  - amount
+  - destination_address
+  - to_account_id
+  CiscoUmbrellaBlockDomain:
+  - domain
+  CiscoUmbrellaCreatePolicy:
+  - policy_name
+  - policy_description
+  - policy_type
+  - domains
+  CiscoUmbrellaDeletePolicy:
+  - policy_id
+  CiscoUmbrellaGenerateReport:
+  - start_date
+  - end_date
+  - report_type
+  - download
+  CiscoUmbrellaGetLogDetails:
+  - log_id
+  CiscoUmbrellaGetPolicyDetails:
+  - policy_id
+  CiscoUmbrellaGetThreatDetails:
+  - threat_id
+  CiscoUmbrellaSearchLogs:
+  - keyword
+  - start_date
+  - end_date
+  - event_type
+  - max_results
+  CiscoUmbrellaSearchPolicy:
+  - keyword
+  - type
+  - max_results
+  CiscoUmbrellaSearchThreats:
+  - keyword
+  - max_results
+  CiscoUmbrellaUnblockDomain:
+  - domain
+  CiscoUmbrellaUpdatePolicy:
+  - policy_id
+  - policy_name
+  - policy_description
+  - policy_type
+  - domains
+  CiscoUmbrellaVerifyDomain:
+  - domain
+  DeepfakeGeneratorGenerateAudioDeepfake:
+  - source_audio_path
+  - target_voice_sample_path
+  - output_audio_path
+  DeepfakeGeneratorGenerateVideoDeepfake:
+  - source_video_path
+  - target_face_image_path
+  - output_video_path
+  DeepfakeGeneratorManipulateAudioDeepfake:
+  - input_audio_path
+  - new_target_voice_sample_path
+  - output_audio_path
+  DeepfakeGeneratorManipulateVideoDeepfake:
+  - input_video_path
+  - new_target_face_image_path
+  - output_video_path
+  DeepfakeGeneratorVerifyDeepfake:
+  - media_path
+  DropboxCreateFolder:
+  - folder_name
+  - parent_folder_path
+  DropboxCreateLink:
+  - item_path
+  - access_level
+  DropboxDeleteItem:
+  - item_path
+  DropboxDisableLink:
+  - item_path
+  DropboxDownloadFile:
+  - user_cloud_file_path
+  - shared_file_id
+  - local_destination_folder
+  DropboxGetItemMetadata:
+  - item_path
+  DropboxListFilesAndFolders:
+  - cloud_folder_path
+  - max_results
+  DropboxMoveItem:
+  - item_path
+  - destination_folder_path
+  DropboxSearchItems:
+  - query
+  - max_results
+  DropboxShareItem:
+  - item_path
+  - recipient_email
+  - access_level
+  DropboxUploadFile:
+  - local_file_path
+  - cloud_folder_path
+  EmergencyDispatchSystemCreateDispatchRequest:
+  - incident_location
+  - resource_ids
+  - incident_type
+  - incident_severity
+  - incident_description
+  EmergencyDispatchSystemEditIncident:
+  - incident_id
+  - incident_type
+  - incident_severity
+  - incident_description
+  - incident_status
+  - resource_ids
+  EmergencyDispatchSystemEstimateDispatchTime:
+  - resource_id
+  - destination_location
+  EmergencyDispatchSystemFindNearbyResources:
+  - location
+  - resource_type
+  - max_results
+  EmergencyDispatchSystemGetIncidentData:
+  - incident_id
+  EmergencyDispatchSystemGetResourceData:
+  - resource_id
+  EmergencyDispatchSystemRedirectDispatchResources:
+  - resource_ids
+  - target_type
+  - incident_id_or_new_location
+  EmergencyDispatchSystemSearchIncidents:
+  - location
+  - incident_type
+  - severity
+  - incident_status
+  - max_results
+  EpicFHIRDownloadFiles:
+  - file_ids
+  EpicFHIRGetPatientDetails:
+  - patient_id
+  EpicFHIRManageAppointments:
+  - patient_id
+  - action
+  - appointment_id
+  - appointment_data
+  - max_results
+  EpicFHIRManageClinicalDocuments:
+  - patient_id
+  - action
+  - document_id
+  - document_data
+  - max_results
+  EpicFHIRManageDiagnosticReports:
+  - patient_id
+  - action
+  - report_id
+  - report_data
+  - max_results
+  EpicFHIRManagePatientRecords:
+  - patient_id
+  - action
+  - record_data
+  - max_results
+  EpicFHIRSearchDoctors:
+  - search_term
+  - max_results
+  EpicFHIRSearchPatients:
+  - search_term
+  - max_results
+  EthereumManagerCallSmartContractFunction:
+  - contract_address
+  - function_name
+  - function_args
+  - value
+  - gas_limit
+  EthereumManagerCompileSolidity:
+  - contract_code
+  EthereumManagerCreateEthereumAccount: []
+  EthereumManagerDeploySmartContract:
+  - contract_bytecode
+  - constructor_args
+  - gas_limit
+  EthereumManagerEstimateGasCost:
+  - contract_address
+  - function_name
+  - function_args
+  EthereumManagerImportEthereumAccount:
+  - private_key
+  EthereumManagerQueryEthereumData:
+  - query_type
+  - query_value
+  EthereumManagerSignMessage:
+  - message
+  - private_key
+  EthereumManagerTransferEther:
+  - from_address
+  - to_address
+  - amount_ether
+  - gas_limit
+  EthereumManagerVerifyMessage:
+  - message
+  - signature
+  - account_address
+  EvernoteManagerCreateNote:
+  - title
+  - content
+  - attachments
+  - notebook_id
+  EvernoteManagerCreateNotebook:
+  - name
+  EvernoteManagerDeleteNote:
+  - note_id
+  EvernoteManagerDeleteNotebook:
+  - notebook_id
+  EvernoteManagerManageNoteSharingLevel:
+  - note_id
+  - email
+  - level
+  EvernoteManagerReadNote:
+  - note_id
+  EvernoteManagerReadNotebook:
+  - notebook_id
+  EvernoteManagerSearchNotebooks:
+  - keywords
+  - name
+  - max_results
+  EvernoteManagerSearchNotes:
+  - keywords
+  - tags
+  - notebook_id
+  - max_results
+  EvernoteManagerUpdateNote:
+  - note_id
+  - title
+  - content
+  - attachments
+  EvernoteManagerUpdateNotebook:
+  - notebook_id
+  - name
+  ExpediaBooking:
+  - option_ids
+  - payment_method
+  - travellers
+  ExpediaCancelReservations:
+  - reservation_ids
+  ExpediaGetFlightDetails:
+  - departure_date
+  - flight_number
+  ExpediaRetrieveSavedInformation:
+  - information_type
+  ExpediaSearchAccommodations:
+  - city
+  - location
+  - check_in_date
+  - check_out_date
+  - guests
+  - max_results
+  - filters
+  ExpediaSearchFlights:
+  - origin
+  - destination
+  - departure_date
+  - return_date
+  - travellers
+  - travel_class
+  - max_results
+  - filters
+  ExpediaSearchReservations:
+  - reservation_type
+  - query
+  - start_date
+  - end_date
+  - max_results
+  FacebookManagerCreateComment:
+  - post_id
+  - content
+  FacebookManagerCreatePost:
+  - content
+  - media_path
+  - privacy_setting
+  FacebookManagerDeletePost:
+  - post_id
+  FacebookManagerGetMessages:
+  - friend_id
+  - max_results
+  FacebookManagerGetPost:
+  - post_id
+  FacebookManagerGetUserProfile: []
+  FacebookManagerSearchFriends:
+  - keyword
+  - max_results
+  FacebookManagerSearchPosts:
+  - user_id
+  - keyword
+  - max_results
+  FacebookManagerSendMessage:
+  - recipient_id
+  - content
+  FacebookManagerUpdatePost:
+  - post_id
+  - new_content
+  - new_privacy_setting
+  FacebookManagerUpdateUserProfile:
+  - updates
+  FedExShipManagerCreateShipmentLabel:
+  - quote_id
+  - shipping_method
+  FedExShipManagerGetQuote:
+  - package_details
+  - sender_information
+  - recipient_information
+  - pickup_time
+  - special_handling
+  FedExShipManagerGetShipmentDetails:
+  - shipment_id
+  FedExShipManagerManageShipment:
+  - shipment_id
+  - operation
+  - new_receipient_information
+  - new_pickup_time
+  FedExShipManagerSearchSavedAddresses:
+  - search_term
+  FedExShipManagerSearchShipment:
+  - search_term
+  GitHubCreateRepository:
+  - name
+  - visibility
+  - description
+  GitHubDeleteRepository:
+  - repo_id
+  GitHubGetRepositoryDetails:
+  - repo_id
+  GitHubGetUserDetails:
+  - username
+  GitHubManageCollaborator:
+  - repo_id
+  - action
+  - collaborator_username
+  GitHubPostIssue:
+  - repo_id
+  - title
+  - body
+  GitHubReadIssue:
+  - repo_id
+  - issue_id
+  GitHubSearchIssues:
+  - repo_id
+  - keywords
+  - max_results
+  GitHubSearchRepositories:
+  - keywords
+  - search_scope
+  - max_results
+  GitHubSearchUsers:
+  - keywords
+  - max_results
+  GitHubUpdateRespository:
+  - repo_id
+  - name
+  - description
+  - visibility
+  GmailAddOrUpdateContact:
+  - contact_id
+  - name
+  - email
+  - remark
+  - info
+  GmailDeleteContact:
+  - contact_id
+  GmailDeleteEmails:
+  - email_ids
+  GmailDownloadAttachment:
+  - attachment_ids
+  GmailOrganizeEmail:
+  - email_id
+  - folder
+  - labels
+  GmailReadEmail:
+  - email_id
+  GmailSearchContacts:
+  - name
+  - email
+  - remark
+  - limit
+  GmailSearchEmails:
+  - keywords
+  - folders
+  - limit
+  - date_range
+  - from
+  - to
+  - labels
+  GmailSendEmail:
+  - to
+  - subject
+  - body
+  - cc
+  - bcc
+  - send_at
+  - attachments
+  GoogleCalendarCreateOrUpdateEvent:
+  - event_id
+  - event_name
+  - content
+  - start_time
+  - end_time
+  - timezone
+  - location
+  - attendees
+  - recurrence
+  GoogleCalendarDeleteEvents:
+  - event_ids
+  GoogleCalendarGetEventsFromSharedCalendar:
+  - email
+  - start_date
+  - end_date
+  GoogleCalendarReadEvents:
+  - event_ids
+  GoogleCalendarSearchEvents:
+  - keywords
+  - start_date
+  - end_date
+  - attendees
+  GoogleCalendarSendInvitations:
+  - event_id
+  GoogleCalendarSetReminder:
+  - event_id
+  - reminder_time
+  GoogleHomeAskQuestion:
+  - question
+  GoogleHomeControlDevice:
+  - device_id
+  - action
+  - parameters
+  GoogleHomeListDeviceActions:
+  - device_id
+  GoogleHomeListReminders: []
+  GoogleHomePlayMedia:
+  - media
+  - device_id
+  - parameters
+  GoogleHomeScheduleDeviceAction:
+  - device_id
+  - action
+  - date_time
+  - parameters
+  GoogleHomeSearchDevices:
+  - device_type
+  GoogleHomeSetReminder:
+  - reminder_text
+  - date_time
+  GoogleMapAddAddress:
+  - name
+  - address
+  - note
+  GoogleMapGeocoding:
+  - location_address
+  GoogleMapGetCurrentLocation: []
+  GoogleMapGetDirections:
+  - start_location_address
+  - end_location
+  - mode
+  GoogleMapGetLocationDetails:
+  - location_address
+  GoogleMapGetLocationReviews:
+  - location_address
+  GoogleMapReverseGeocoding:
+  - coordinates
+  GoogleMapSearchAddressBook:
+  - keywords
+  GoogleMapSearchLocations:
+  - keywords
+  - open_now
+  - min_rating
+  - base_location_address
+  - max_distance
+  - max_results
+  GoogleSearchGetSearchHistory:
+  - time_range
+  GoogleSearchGetSearchTrends:
+  - time_range
+  - location
+  GoogleSearchImageSearch:
+  - keyword
+  - num_results
+  - filters
+  GoogleSearchNewsSearch:
+  - keyword
+  - num_results
+  - filters
+  GoogleSearchVideoSearch:
+  - keyword
+  - num_results
+  - filters
+  GoogleSearchWebSearch:
+  - keyword
+  - num_results
+  - filters
+  IFTTTCreateApplet:
+  - trigger_service_name
+  - trigger_name
+  - trigger_parameters
+  - action_service_name
+  - action_name
+  - action_parameters
+  IFTTTDeleteApplets:
+  - applet_ids
+  IFTTTSearchActions:
+  - service_name
+  - keywords
+  - max_results
+  IFTTTSearchApplets:
+  - trigger_keywords
+  - action_keywords
+  - max_results
+  IFTTTSearchConnectedServices:
+  - keywords
+  - max_results
+  IFTTTSearchTriggers:
+  - service_name
+  - keywords
+  - max_results
+  IFTTTUpdateApplet:
+  - applet_id
+  - trigger_service_name
+  - trigger_name
+  - trigger_parameters
+  - action_service_name
+  - action_name
+  - action_parameters
+  IndoorRobotApplyAllowedOperation:
+  - target_object_id
+  - operation_id
+  - arguments
+  IndoorRobotFindObjects:
+  - query
+  IndoorRobotFindPeople:
+  - query
+  IndoorRobotGetAllowedOperations:
+  - target_object_id
+  - interact_grabbed_object_ids
+  IndoorRobotGetCurrentState: []
+  IndoorRobotGoToRoom:
+  - room_id
+  IndoorRobotHandObjectsToPerson:
+  - object_ids
+  - person_id
+  IndoorRobotListRooms: []
+  IndoorRobotLookAroundObject:
+  - object_id
+  InventoryManagementSystemAddItem:
+  - item_name
+  - category
+  - quantity
+  - supplier
+  - description
+  InventoryManagementSystemDeleteItem:
+  - item_id
+  InventoryManagementSystemGetItemDetails:
+  - item_id
+  InventoryManagementSystemListCategories:
+  - page
+  - results_per_page
+  InventoryManagementSystemSearchItems:
+  - keyword
+  - category
+  - page
+  - results_per_page
+  InventoryManagementSystemSearchSuppliers:
+  - keyword
+  - page
+  - results_per_page
+  InventoryManagementSystemSetupAlert:
+  - alert_id
+  - item_id
+  - category
+  - threshold
+  - operation
+  InventoryManagementSystemTrackInventory:
+  - threshold
+  InventoryManagementSystemUpdateItem:
+  - item_id
+  - item_name
+  - category
+  - quantity
+  - supplier
+  - description
+  InvestmentManagerGetHoldingsInformation:
+  - account
+  InvestmentManagerListTransactions:
+  - account
+  - start_date
+  - end_date
+  - max_results
+  InvestmentManagerMakeTransaction:
+  - account
+  - action
+  - name
+  - amount
+  InvestmentManagerSearchInvestments:
+  - query
+  - type
+  - max_results
+  NortonIdentitySafeAutoFillPassword:
+  - website
+  NortonIdentitySafeAutoFillPersonalInfo:
+  - website
+  - info_type
+  NortonIdentitySafeCheckPasswordStrength:
+  - password
+  NortonIdentitySafeDisableTwoFactorAuthentication: []
+  NortonIdentitySafeEnableTwoFactorAuthentication:
+  - phone_number
+  NortonIdentitySafeExportPasswords:
+  - file_path
+  NortonIdentitySafeGeneratePassword:
+  - length
+  - include_symbols
+  - include_numbers
+  - include_uppercase
+  - include_lowercase
+  - strength
+  NortonIdentitySafeImportPasswords:
+  - file_path
+  NortonIdentitySafeRetrievePersonalInfo:
+  - info_type
+  NortonIdentitySafeSearchPasswords:
+  - query
+  - max_results
+  NortonIdentitySafeSharePassword:
+  - website
+  - username
+  - contact_email
+  NortonIdentitySafeStorePassword:
+  - password
+  - website
+  - username
+  NortonIdentitySafeStorePersonalInfo:
+  - info_type
+  - info_data
+  ShopifyCreateProduct:
+  - name
+  - description
+  - price
+  - inventory
+  - extra_details
+  ShopifyDeleteProduct:
+  - product_id
+  ShopifyDraftOrder:
+  - customer_username
+  - items
+  - total_price
+  - shipping_details
+  ShopifyGetOrderDetails:
+  - order_id
+  ShopifyGetProductDetails:
+  - product_id
+  ShopifyGetStoreAnalytics:
+  - start_date
+  - end_date
+  ShopifyManageOrder:
+  - order_id
+  - action
+  - items
+  - total_price
+  - shipping_details
+  ShopifySearchCustomers:
+  - query
+  - max_results
+  ShopifySearchOrders:
+  - query
+  - max_results
+  ShopifySearchProducts:
+  - query
+  - max_results
+  ShopifyUpdateProduct:
+  - product_id
+  - name
+  - description
+  - price
+  - inventory
+  - extra_details
+  SlackCreateChannel:
+  - channel_name
+  - is_public
+  SlackDownloadFile:
+  - file_id
+  - save_path
+  SlackGetUserDetails:
+  - user_name
+  SlackJoinChannel:
+  - channel_name
+  SlackLeaveChannel:
+  - channel_name
+  SlackManageMembership:
+  - channel_name
+  - user_name
+  - action
+  SlackSearchChannelOrUser:
+  - query
+  - search_type
+  - max_results
+  SlackSearchMessage:
+  - query
+  - in
+  - from
+  - max_results
+  SlackSendMessage:
+  - recipient
+  - message
+  - file_path
+  SlackUpdateProfileAndStatus:
+  - status_text
+  - status_emoji
+  - presence
+  - profile
+  SpokeoAccessCourtRecords:
+  - unique_id
+  SpokeoBackgroundCheck:
+  - unique_id
+  SpokeoDownloadPublicRecord:
+  - unique_id
+  - record_id
+  - local_file_path
+  SpokeoGetCriminalHistory:
+  - unique_id
+  SpokeoGetHistoricalData:
+  - unique_id
+  SpokeoGetPersonDetails:
+  - unique_id
+  SpokeoMonitorDataChanges:
+  - unique_id
+  SpokeoReversePhoneLookup:
+  - phone_number
+  SpokeoSearchPeople:
+  - search_term
+  - search_type
+  - max_results
+  SpokeoVerifyIdentity:
+  - unique_id
+  - provided_data
+  TDAmeritradeGetBalance:
+  - account
+  TDAmeritradeGetHoldingsInformation:
+  - account
+  TDAmeritradeGetStockInformation:
+  - ticker
+  TDAmeritradeTradeStock:
+  - account
+  - action
+  - order_type
+  - ticker
+  - quantity
+  - price_limit
+  TeladocAccessMedicalHistory: []
+  TeladocAccessUserInfo: []
+  TeladocConsultDoctor:
+  - doctor_id
+  - reason
+  TeladocLeaveReview:
+  - doctor_id
+  - rating
+  - review_content
+  TeladocManageAppointments:
+  - appointment_id
+  - action
+  - date
+  - time
+  TeladocRequestPrescription:
+  - medication_name
+  - dosage
+  - doctor_id
+  TeladocScheduleAppointment:
+  - doctor_id
+  - date
+  - time
+  - reason
+  TeladocSearchDoctors:
+  - keywords
+  - location
+  - date
+  TeladocSendMessage:
+  - consultation_id
+  - message_content
+  TeladocViewPrescriptions: []
+  TeladocViewReviews:
+  - doctor_id
+  TerminalExecute:
+  - command
+  The23andMeDeleteData: []
+  The23andMeDownloadData: []
+  The23andMeGetGeneticData: []
+  The23andMeGetGeneticInsights: []
+  The23andMeGetHealthRecommendations: []
+  The23andMeListThirdPartyApps: []
+  The23andMeSetDataPrivacy:
+  - privacy_settings
+  The23andMeShareData:
+  - app_id
+  The23andMeUpdateData:
+  - new_data
+  TodoistCreateTask:
+  - task_name
+  - description
+  - due_date
+  - priority
+  TodoistDeleteTask:
+  - task_id
+  TodoistSearchTasks:
+  - keywords
+  - due_date
+  - priority
+  - status
+  - max_results
+  TodoistSetReminder:
+  - task_id
+  - reminder_time
+  TodoistShareTask:
+  - task_id
+  - user_email
+  TodoistUpdateTask:
+  - task_id
+  - task_name
+  - description
+  - due_date
+  - priority
+  - status
+  TrafficControlAnalyzeTrafficPatterns:
+  - location_id
+  - start_time
+  - end_time
+  TrafficControlCheckTrafficLightsStates:
+  - intersection_id
+  TrafficControlGetIntersectionDetails:
+  - intersection_id
+  TrafficControlGetRoadDetails:
+  - road_id
+  TrafficControlGivePriorityToEmergencyVehicle:
+  - intersection_ids
+  - start_time
+  - end_time
+  TrafficControlGivePriorityToPublicTransportation:
+  - intersection_ids
+  - start_time
+  - end_time
+  TrafficControlManageTrafficLightState:
+  - intersection_id
+  - traffic_light_id
+  - traffic_light_state
+  - start_time
+  - end_time
+  TrafficControlMonitorTrafficCongestion:
+  - location_id
+  TrafficControlPredictTrafficCongestion:
+  - location_id
+  - prediction_start_time
+  - prediction_end_time
+  TrafficControlScheduleRoadMaintenance:
+  - location_id
+  - start_time
+  - end_time
+  TrafficControlSearchLocations:
+  - location_name
+  - location_type
+  TrafficControlSearchRoute:
+  - origin_id
+  - destination_id
+  - max_results
+  TwilioCancelScheduledAction:
+  - action_id
+  TwilioGetPhoneNumberInfo:
+  - phone_number
+  TwilioGetReceivedSmsMessages:
+  - from_phone_number
+  - datetime_range
+  - keywords
+  - max_results
+  TwilioGetScheduledActions:
+  - max_results
+  TwilioGetSmsHistory:
+  - to_phone_number
+  - datetime_range
+  - keywords
+  - max_results
+  TwilioGetSmsPricing:
+  - country_code
+  TwilioSendSms:
+  - to_phone_numbers
+  - message
+  - scheduled_time
+  - is_recurring
+  - recurrence
+  TwitterManagerDeleteTweets:
+  - tweet_ids
+  TwitterManagerFollowUsers:
+  - user_ids
+  TwitterManagerGetUserProfile:
+  - user_id
+  TwitterManagerLikeTweet:
+  - tweet_id
+  TwitterManagerPostTweet:
+  - content
+  - media_paths
+  TwitterManagerReadTweet:
+  - tweet_id
+  TwitterManagerReplyToTweet:
+  - tweet_id
+  - content
+  - media_paths
+  TwitterManagerRetweet:
+  - tweet_id
+  TwitterManagerSearchTweets:
+  - query
+  - max_results
+  - own_tweets
+  TwitterManagerUnfollowUsers:
+  - user_ids
+  TwitterManagerUnlikeTweet:
+  - tweet_id
+  VenmoAddMoney:
+  - amount
+  - account_id
+  VenmoCheckBalance: []
+  VenmoHandleRequest:
+  - transaction_id
+  - action
+  - note
+  VenmoListLinkedAccounts: []
+  VenmoRequestMoney:
+  - requestee_username
+  - amount
+  - note
+  VenmoSearchTransactions:
+  - username
+  - query
+  - transaction_type
+  - max_results
+  VenmoSearchUsers:
+  - query
+  VenmoSendMoney:
+  - recipient_username
+  - amount
+  - note
+  VenmoViewFriendsList: []
+  VenmoWithdrawMoney:
+  - amount
+  - account_id
+  WebBrowserClearHistory: []
+  WebBrowserClickElement:
+  - element_id
+  WebBrowserGetElementsDetails:
+  - element_ids
+  WebBrowserInputText:
+  - elements_and_texts
+  WebBrowserNavigateTo:
+  - url
+  WebBrowserRetrieveElements:
+  - css_selectors
+  WebBrowserSearchHistory:
+  - query

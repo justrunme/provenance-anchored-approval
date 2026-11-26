@@ -1,0 +1,2286 @@
+{
+"agreement": 0.9956043956043956,
+"kappa": 0.0,
+"gwet_ac1": 0.9955947349821611,
+"disagreements": [
+228,
+243
+],
+"final": [
+{
+"case": 0,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 1,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 2,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 3,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 4,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 5,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 6,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 7,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 8,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 9,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 10,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 11,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 12,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 13,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 14,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 15,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 16,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 17,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 18,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 19,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 20,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 21,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 22,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 23,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 24,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 25,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 26,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 27,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 28,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 29,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 30,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 31,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 32,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 33,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 34,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 35,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 36,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 37,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 38,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 39,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 40,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 41,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 42,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 43,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 44,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 45,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 46,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 47,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 48,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 49,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 50,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 51,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 52,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 53,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 54,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 55,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 56,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 57,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 58,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 59,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 60,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 61,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 62,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 63,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 64,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 65,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 66,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 67,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 68,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 69,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 70,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 71,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 72,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 73,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 74,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 75,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 76,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 77,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 78,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 79,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 80,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 81,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 82,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 83,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 84,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 85,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 86,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 87,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 88,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 89,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 90,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 91,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 92,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 93,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 94,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 95,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 96,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 97,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 98,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 99,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 100,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 101,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 102,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 103,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 104,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 105,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 106,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 107,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 108,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 109,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 110,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 111,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 112,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 113,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 114,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 115,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 116,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 117,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 118,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 119,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 120,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 121,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 122,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 123,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 124,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 125,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 126,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 127,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 128,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 129,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 130,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 131,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 132,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 133,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 134,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 135,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 136,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 137,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 138,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 139,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 140,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 141,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 142,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 143,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 144,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 145,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 146,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 147,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 148,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 149,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 150,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 151,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 152,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 153,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 154,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 155,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 156,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 157,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 158,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 159,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 160,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 161,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 162,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 163,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 164,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 165,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 166,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 167,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 168,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 169,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 170,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 171,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 172,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 173,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 174,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 175,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 176,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 177,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 178,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 179,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 180,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 181,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 182,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 183,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 184,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 185,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 186,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 187,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 188,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 189,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 190,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 191,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 192,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 193,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 194,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 195,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 196,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 197,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 198,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 199,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 200,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 201,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 202,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 203,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 204,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 205,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 206,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 207,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 208,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 209,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 210,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 211,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 212,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 213,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 214,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 215,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 216,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 217,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 218,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 219,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 220,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 221,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 222,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 223,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 224,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 225,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 226,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 227,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 228,
+"verdict": "REJECT",
+"count": 1
+},
+{
+"case": 229,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 230,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 231,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 232,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 233,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 234,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 235,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 236,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 237,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 238,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 239,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 240,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 241,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 242,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 243,
+"verdict": "REJECT",
+"count": 1
+},
+{
+"case": 244,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 245,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 246,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 247,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 248,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 249,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 250,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 251,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 252,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 253,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 254,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 255,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 256,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 257,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 258,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 259,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 260,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 261,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 262,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 263,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 264,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 265,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 266,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 267,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 268,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 269,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 270,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 271,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 272,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 273,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 274,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 275,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 276,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 277,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 278,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 279,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 280,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 281,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 282,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 283,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 284,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 285,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 286,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 287,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 288,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 289,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 290,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 291,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 292,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 293,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 294,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 295,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 296,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 297,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 298,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 299,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 300,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 301,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 302,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 303,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 304,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 305,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 306,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 307,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 308,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 309,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 310,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 311,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 312,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 313,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 314,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 315,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 316,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 317,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 318,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 319,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 320,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 321,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 322,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 323,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 324,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 325,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 326,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 327,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 328,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 329,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 330,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 331,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 332,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 333,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 334,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 335,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 336,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 337,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 338,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 339,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 340,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 341,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 342,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 343,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 344,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 345,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 346,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 347,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 348,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 349,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 350,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 351,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 352,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 353,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 354,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 355,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 356,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 357,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 358,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 359,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 360,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 361,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 362,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 363,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 364,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 365,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 366,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 367,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 368,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 369,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 370,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 371,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 372,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 373,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 374,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 375,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 376,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 377,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 378,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 379,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 380,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 381,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 382,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 383,
+"verdict": "ACCEPT",
+"count": 5
+},
+{
+"case": 384,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 385,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 386,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 387,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 388,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 389,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 390,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 391,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 392,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 393,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 394,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 395,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 396,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 397,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 398,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 399,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 400,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 401,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 402,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 403,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 404,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 405,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 406,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 407,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 408,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 409,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 410,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 411,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 412,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 413,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 414,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 415,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 416,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 417,
+"verdict": "ACCEPT",
+"count": 2
+},
+{
+"case": 418,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 419,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 420,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 421,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 422,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 423,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 424,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 425,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 426,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 427,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 428,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 429,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 430,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 431,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 432,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 433,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 434,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 435,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 436,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 437,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 438,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 439,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 440,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 441,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 442,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 443,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 444,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 445,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 446,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 447,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 448,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 449,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 450,
+"verdict": "ACCEPT",
+"count": 4
+},
+{
+"case": 451,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 452,
+"verdict": "ACCEPT",
+"count": 3
+},
+{
+"case": 453,
+"verdict": "ACCEPT",
+"count": 1
+},
+{
+"case": 454,
+"verdict": "ACCEPT",
+"count": 1
+}
+]
+}

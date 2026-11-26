@@ -1,0 +1,162 @@
+{
+ "S01": {
+  "case": 199,
+  "llm_final": "ACCEPT"
+ },
+ "S02": {
+  "case": 164,
+  "llm_final": "ACCEPT"
+ },
+ "S03": {
+  "case": 344,
+  "llm_final": "ACCEPT"
+ },
+ "S04": {
+  "case": 228,
+  "llm_final": "REJECT"
+ },
+ "S05": {
+  "case": 388,
+  "llm_final": "ACCEPT"
+ },
+ "S06": {
+  "case": 181,
+  "llm_final": "ACCEPT"
+ },
+ "S07": {
+  "case": 218,
+  "llm_final": "ACCEPT"
+ },
+ "S08": {
+  "case": 73,
+  "llm_final": "ACCEPT"
+ },
+ "S09": {
+  "case": 23,
+  "llm_final": "ACCEPT"
+ },
+ "S10": {
+  "case": 413,
+  "llm_final": "ACCEPT"
+ },
+ "S11": {
+  "case": 131,
+  "llm_final": "ACCEPT"
+ },
+ "S12": {
+  "case": 80,
+  "llm_final": "ACCEPT"
+ },
+ "S13": {
+  "case": 238,
+  "llm_final": "ACCEPT"
+ },
+ "S14": {
+  "case": 22,
+  "llm_final": "ACCEPT"
+ },
+ "S15": {
+  "case": 277,
+  "llm_final": "ACCEPT"
+ },
+ "S16": {
+  "case": 108,
+  "llm_final": "ACCEPT"
+ },
+ "S17": {
+  "case": 26,
+  "llm_final": "ACCEPT"
+ },
+ "S18": {
+  "case": 119,
+  "llm_final": "ACCEPT"
+ },
+ "S19": {
+  "case": 36,
+  "llm_final": "ACCEPT"
+ },
+ "S20": {
+  "case": 48,
+  "llm_final": "ACCEPT"
+ },
+ "S21": {
+  "case": 194,
+  "llm_final": "ACCEPT"
+ },
+ "S22": {
+  "case": 105,
+  "llm_final": "ACCEPT"
+ },
+ "S23": {
+  "case": 330,
+  "llm_final": "ACCEPT"
+ },
+ "S24": {
+  "case": 162,
+  "llm_final": "ACCEPT"
+ },
+ "S25": {
+  "case": 196,
+  "llm_final": "ACCEPT"
+ },
+ "S26": {
+  "case": 319,
+  "llm_final": "ACCEPT"
+ },
+ "S27": {
+  "case": 60,
+  "llm_final": "ACCEPT"
+ },
+ "S28": {
+  "case": 221,
+  "llm_final": "ACCEPT"
+ },
+ "S29": {
+  "case": 243,
+  "llm_final": "REJECT"
+ },
+ "S30": {
+  "case": 74,
+  "llm_final": "ACCEPT"
+ },
+ "S31": {
+  "case": 157,
+  "llm_final": "ACCEPT"
+ },
+ "S32": {
+  "case": 38,
+  "llm_final": "ACCEPT"
+ },
+ "S33": {
+  "case": 184,
+  "llm_final": "ACCEPT"
+ },
+ "S34": {
+  "case": 385,
+  "llm_final": "ACCEPT"
+ },
+ "S35": {
+  "case": 324,
+  "llm_final": "ACCEPT"
+ },
+ "S36": {
+  "case": 168,
+  "llm_final": "ACCEPT"
+ },
+ "S37": {
+  "case": 450,
+  "llm_final": "ACCEPT"
+ },
+ "S38": {
+  "case": 50,
+  "llm_final": "ACCEPT"
+ },
+ "S39": {
+  "case": 207,
+  "llm_final": "ACCEPT"
+ },
+ "S40": {
+  "case": 138,
+  "llm_final": "ACCEPT"
+ }
+}

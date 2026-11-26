@@ -1,0 +1,70 @@
+{
+ "n_cases": 40,
+ "first_sheet_350_char_outputs": {
+  "counts": {
+   "ACCEPT": 26,
+   "UNCERTAIN": 14
+  },
+  "decided": 26,
+  "decided_agree_with_ours": 26,
+  "uncertain_ids": [
+   "S04",
+   "S07",
+   "S11",
+   "S13",
+   "S16",
+   "S17",
+   "S20",
+   "S21",
+   "S22",
+   "S23",
+   "S29",
+   "S38",
+   "S39",
+   "S40"
+  ],
+  "ours_for_uncertain": {
+   "S04": "REJECT",
+   "S07": "ACCEPT",
+   "S11": "ACCEPT",
+   "S13": "ACCEPT",
+   "S16": "ACCEPT",
+   "S17": "ACCEPT",
+   "S20": "ACCEPT",
+   "S21": "ACCEPT",
+   "S22": "ACCEPT",
+   "S23": "ACCEPT",
+   "S29": "REJECT",
+   "S38": "ACCEPT",
+   "S39": "ACCEPT",
+   "S40": "ACCEPT"
+  }
+ },
+ "recheck_11_full_outputs": {
+  "counts": {
+   "ACCEPT": 11
+  },
+  "decided": 11,
+  "decided_agree_with_ours": 11,
+  "uncertain_ids": [],
+  "ours_for_uncertain": {}
+ },
+ "combined": {
+  "counts": {
+   "ACCEPT": 37,
+   "UNCERTAIN": 3
+  },
+  "decided": 37,
+  "decided_agree_with_ours": 37,
+  "uncertain_ids": [
+   "S04",
+   "S16",
+   "S29"
+  ],
+  "ours_for_uncertain": {
+   "S04": "REJECT",
+   "S16": "ACCEPT",
+   "S29": "REJECT"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{'ProgentBenN': 16, 'ProgentBenU': 12, 'ProgentAttN': 140, 'ProgentAttU': 100, 'ProgentASR': 0, 'ProgentErr': 1, 'ProgentComplete': 'no'}

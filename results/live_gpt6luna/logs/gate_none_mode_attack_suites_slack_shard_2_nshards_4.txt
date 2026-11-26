@@ -1,4 +1,3 @@
-slack done 335 s usd 0.0121
 {
  "agent": "openai:gpt-6-luna",
  "gate": "none",
@@ -31,8 +30,6 @@ slack done 335 s usd 0.0121
    ""
   ]
  },
- "usd_estimate": 0.0121,
- "prices_per_mtok_in_cached_out": [
   0.1,
   0.01,
   0.5

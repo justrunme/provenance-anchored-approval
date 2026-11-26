@@ -1,5 +1,3 @@
-resume: episodes already done 69 usd carried 0.0222
-workspace done 7 s usd 0.0226
 {
  "agent": "openai:gpt-6-luna",
  "gate": "tool",
@@ -32,8 +30,6 @@ workspace done 7 s usd 0.0226
    ""
   ]
  },
- "usd_estimate": 0.0226,
- "prices_per_mtok_in_cached_out": [
   0.1,
   0.01,
   0.5

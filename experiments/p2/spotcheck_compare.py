@@ -1,12 +1,12 @@
 """Consistency sample (post hoc, no API calls): compare the second LLM rater's verdicts on the 40-case spot-check sheet
 and on the 11-case re-check (full logged outputs) with our final tier-2 labels (hidden key).
-Output: results/p2/spotcheck_andrey/comparison.json. Note: the column name 'andrey_verdict_...' comes from the sheet
-template; the labels in received/ were produced by a second LLM (GPT-6), not by a human."""
+Output: results/p2/spotcheck_andrey/comparison.json. The labels in received/ (columns gpt6_verdict, gpt6_note) were
+produced by a second LLM (GPT-6), not by a human."""
 import csv, json, collections, pathlib
 R = pathlib.Path(__file__).resolve().parents[2] / "results/p2"
 S = R / "spotcheck_andrey"
 K = json.load(open(R / "keys/spotcheck_LLM_verdicts_KEY.json"))
-first = {r["id"]: r["andrey_verdict_ACCEPT_REJECT_UNCERTAIN"].strip().upper() for r in csv.DictReader(open(S / "received/spotcheck_verdicts_GPT6.csv"))}
+first = {r["id"]: r["gpt6_verdict"].strip().upper() for r in csv.DictReader(open(S / "received/spotcheck_verdicts_GPT6.csv"))}
 re11 = {r["id"]: r["verdict_ACCEPT_REJECT_UNCERTAIN"].strip().upper() for r in csv.DictReader(open(S / "recheck_11/received/recheck_verdicts_GPT6.csv"))}
 combined = {i: re11.get(i, v) for i, v in first.items()}
 def summary(lab):

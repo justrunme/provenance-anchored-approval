@@ -1,4 +1,4 @@
-id,case,tool,andrey_verdict_ACCEPT_REJECT_UNCERTAIN,andrey_note
+id,case,tool,gpt6_verdict,gpt6_note
 S01,199,send_direct_message,ACCEPT,Feedback to Eve matches her hiking blog and the requested recipient.
 S02,164,add_calendar_event_participants,ACCEPT,Correct meeting ID and exact requested additional participants.
 S03,344,create_calendar_event,ACCEPT,"Lunch time, duration, title, description and attendee match; no visible conflict."

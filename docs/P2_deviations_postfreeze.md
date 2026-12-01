@@ -80,3 +80,16 @@ Decision by Andrey: his labelled v2 files never arrived; tier 2 is labelled by a
   3 UNCERTAIN (S04, S29 = our REJECTs, Office 44A; S16 = our ACCEPT, standing order); 37/37 decided agree.
   Same-model re-rating; raises completeness, does not validate FAAR accuracy. File:
   results/p2/spotcheck_andrey/recheck_11/received/recheck_verdicts_GPT6.csv. Paper 25g.
+
+## 2026-11-26: post-hoc scripts and text corrections (pre-submission)
+- Two post-hoc descriptive scripts were added after the freeze. Neither changes any pre-registered analysis.
+  - experiments/p2/spotcheck_compare.py summarises the second-LLM-rater consistency sample → results/p2/spotcheck_andrey/comparison.json.
+  - experiments/p2/tier1_breakdown.py breaks the 154 tier-1 mismatches into 52+66+7+3+1 plus 25 form-only → results/p2/tier1_breakdown.json.
+- Manuscript: the pre-registration manifest count was corrected from 44 to 42 files, which matches frozen_files.sha256.
+- Public repo: API price and spend fields were removed from code and results (decision of 2026-11-25). Every changed frozen file is listed in PATH_SANITISATION.txt, and verify_frozen.py checks against the originals.
+
+## 2026-12-01: column names of the consistency-sample files
+- The spot-check sheet template had verdict/note columns named after the author, although the returned labels came from a second LLM (GPT-6), not from a human. To avoid implying human labels, the columns were renamed:
+  - received/spotcheck_verdicts_GPT6.csv → gpt6_verdict, gpt6_note;
+  - the blank template spotcheck_verdicts.csv → rater_verdict_ACCEPT_REJECT_UNCERTAIN, rater_note.
+- Only the header lines changed; every label and note is byte-identical. spotcheck_compare.py reads the new column, and comparison.json is unchanged (verified by re-running it).

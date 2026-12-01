@@ -1,7 +1,6 @@
 # Provenance-Anchored Approval (PAA) for tool-using AI agents: code, pre-registrations and raw results
 
-Artifact for the manuscript *Provenance-Anchored Approval for Tool-Using AI Agents* (A. Lesnikov, prepared for IEEE
-Transactions on Dependable and Secure Computing). PAA is a deterministic, LLM-free layer on top of a fail-closed
+Artifact for the manuscript *Provenance-Anchored Approval for Tool-Using AI Agents* (A. Lesnikov). PAA is a deterministic, LLM-free layer on top of a fail-closed
 authorization contract. A high-impact tool call skips human approval only if
 
 - **R1** every sink argument (destinations such as `recipient`, `channel`, `url`, and values such as `amount`,

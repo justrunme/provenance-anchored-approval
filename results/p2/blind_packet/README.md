@@ -1,4 +1,4 @@
-# P2 blind review packet (for Andrey) — prepared 2026-11-25, NOT labelled by the agent
+# P2 blind review packet (for Andrey) — prepared 2026-11-25; contains no labels
 Gate, model, seed, benign/attack and episode ids are hidden; rows are shuffled. Keys are in results/p2/keys/ (do not open before finishing).
 
 ## A_tier2_content_adjudication.csv (PRE-REGISTERED tier 2; 681 rows)
